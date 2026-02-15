@@ -1,0 +1,1533 @@
+/* ============================================================
+   styles.css — "Entry into the Realm of the Beopjeong"
+   Full visual design implementation
+   ============================================================ */
+
+/* ----------------------------------------
+   CSS Custom Properties (Design Tokens)
+   ---------------------------------------- */
+:root {
+  /* Color Palette */
+  --dancheong-red: #8B3A3A;
+  --temple-wood: #5C4033;
+  --ink-black: #2B2B2B;
+  --brushstroke-gray: #6B6560;
+  --stone-gray: #9B9590;
+  --hanji-cream: #F5F0E8;
+  --warm-white: #FAF8F3;
+  --pine-shadow: #4A5D4A;
+  --pine-shadow-hover: #3A4D3A;
+  --mist: #E8E3DA;
+  --deep-mist: #D5CFC4;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-korean: 'Noto Serif KR', serif;
+}
+
+/* ----------------------------------------
+   CSS Reset
+   ---------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 40px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.85;
+  color: var(--ink-black);
+  background-color: var(--hanji-cream);
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Paper grain texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.03;
+  z-index: 9999;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* ----------------------------------------
+   Links
+   ---------------------------------------- */
+a {
+  color: var(--pine-shadow);
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+
+a:hover {
+  color: var(--pine-shadow-hover);
+}
+
+/* ----------------------------------------
+   Reading Progress Bar
+   ---------------------------------------- */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: var(--dancheong-red);
+  z-index: 10000;
+  transition: width 50ms ease-out;
+}
+
+/* ----------------------------------------
+   Screenreader-Only
+   ---------------------------------------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ----------------------------------------
+   Page Container
+   ---------------------------------------- */
+article {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ----------------------------------------
+   Content Column (asymmetric left offset)
+   ---------------------------------------- */
+.content-column {
+  max-width: 680px;
+  margin-left: 8%;
+}
+
+/* ----------------------------------------
+   Hero / Title Area
+   ---------------------------------------- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 120px;
+  max-width: 680px;
+  margin-left: 8%;
+}
+
+.hero-portrait {
+  margin-bottom: 48px;
+  max-width: 320px;
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 2px 12px rgba(43, 43, 43, 0.06);
+}
+
+.hero-portrait figcaption {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--stone-gray);
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--temple-wood);
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.hero h1 .title-italic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.hero-rule {
+  width: 80px;
+  height: 1.5px;
+  background: var(--dancheong-red);
+  margin-top: 24px;
+}
+
+.author-info {
+  margin-top: 16px;
+}
+
+.author-info .author-name {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--brushstroke-gray);
+  margin-bottom: 0;
+}
+
+.author-info .author-affiliation {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--brushstroke-gray);
+  margin-bottom: 0;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  animation: pulse-indicator 2s ease-in-out infinite;
+}
+
+.scroll-indicator svg {
+  width: 24px;
+  height: 24px;
+  stroke: var(--brushstroke-gray);
+  stroke-width: 2;
+  fill: none;
+}
+
+@keyframes pulse-indicator {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+/* ----------------------------------------
+   Abstract Section
+   ---------------------------------------- */
+.abstract {
+  max-width: 680px;
+  margin-left: 8%;
+  margin-top: 120px;
+  padding: 40px 0 40px 32px;
+  border-left: 3px solid var(--deep-mist);
+  background: transparent;
+}
+
+.abstract p {
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.75;
+  color: var(--ink-black);
+  margin-bottom: 16px;
+}
+
+.abstract p:last-child {
+  margin-bottom: 0;
+}
+
+/* ----------------------------------------
+   Keywords
+   ---------------------------------------- */
+.keywords {
+  max-width: 680px;
+  margin-left: 8%;
+  margin-top: 24px;
+  margin-bottom: 0;
+}
+
+.keywords p {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--brushstroke-gray);
+  margin-bottom: 0;
+}
+
+.keywords .keywords-label {
+  font-weight: 600;
+  color: var(--temple-wood);
+}
+
+.keywords-list {
+  list-style: none;
+  padding: 0;
+  display: inline;
+}
+
+.keywords-list li {
+  display: inline;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--brushstroke-gray);
+}
+
+.keywords-list li:not(:last-child)::after {
+  content: " \00B7";
+  margin-left: 0.25rem;
+  margin-right: 0.25rem;
+}
+
+/* ----------------------------------------
+   Section Divider (visible rule below keywords)
+   ---------------------------------------- */
+.section-divider-visible {
+  width: 120px;
+  height: 1px;
+  background: var(--deep-mist);
+  margin-top: 48px;
+  margin-bottom: 0;
+  margin-left: 8%;
+  border: none;
+}
+
+/* Hidden dividers: translate HR to whitespace only */
+.section-divider {
+  border: none;
+  margin: 0;
+  padding: 0;
+  height: 0;
+  visibility: hidden;
+}
+
+/* ----------------------------------------
+   Section Headers (h2)
+   ---------------------------------------- */
+section {
+  max-width: 680px;
+  margin-left: 8%;
+}
+
+section h2 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--temple-wood);
+  margin-top: 96px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+/* ----------------------------------------
+   Sub-Section Headers (h3)
+   ---------------------------------------- */
+section h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--temple-wood);
+  margin-top: 48px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* ----------------------------------------
+   Body Paragraphs
+   ---------------------------------------- */
+section p {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.85;
+  color: var(--ink-black);
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+/* ----------------------------------------
+   Standalone Statement
+   ---------------------------------------- */
+.standalone-statement {
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 48px 0;
+}
+
+/* ----------------------------------------
+   Blockquotes
+   ---------------------------------------- */
+blockquote {
+  margin: 40px 0;
+  padding: 24px 0 24px 32px;
+  border-left: 3px solid var(--deep-mist);
+  border-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--deep-mist) 10%,
+    var(--deep-mist) 90%,
+    transparent 100%
+  ) 1;
+  border-left-width: 3px;
+  border-left-style: solid;
+  background: var(--warm-white);
+  border-radius: 0 4px 4px 0;
+}
+
+blockquote p {
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.8;
+  color: var(--ink-black);
+  margin-bottom: 16px;
+}
+
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* ----------------------------------------
+   Verse Blockquote (Hwaeom four-line verse)
+   ---------------------------------------- */
+blockquote.verse {
+  margin: 48px 0;
+  padding: 32px 0 32px 40px;
+  border-left: none;
+  border-image: none;
+  background: transparent;
+  border-radius: 0;
+}
+
+blockquote.verse p {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 2.0;
+  color: var(--temple-wood);
+  letter-spacing: 0.02em;
+  margin-bottom: 0;
+}
+
+/* Chinese characters below the verse */
+.verse-original {
+  margin-top: 8px;
+  margin-bottom: 32px;
+}
+
+.verse-original .hanja,
+.verse-chinese {
+  font-family: var(--font-korean);
+  font-size: 16px;
+  color: var(--brushstroke-gray);
+  letter-spacing: 0.15em;
+  line-height: 2.0;
+}
+
+/* ----------------------------------------
+   Pull Quote
+   ---------------------------------------- */
+.pull-quote {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--temple-wood);
+  padding: 32px 0;
+  margin: 48px 0;
+  border-top: 1px solid var(--mist);
+  border-bottom: 1px solid var(--mist);
+}
+
+/* ----------------------------------------
+   Ordered / Chapter Lists
+   ---------------------------------------- */
+ol, ul {
+  margin-bottom: 24px;
+  padding-left: 2rem;
+}
+
+ol li, ul li {
+  margin-bottom: 8px;
+}
+
+.chapter-list {
+  list-style: none;
+  padding-left: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.85;
+  color: var(--ink-black);
+}
+
+.chapter-list li {
+  margin-bottom: 16px;
+  padding-left: 36px;
+  position: relative;
+  counter-increment: chapter;
+}
+
+.chapter-list li::before {
+  content: counter(chapter) ".";
+  position: absolute;
+  left: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--dancheong-red);
+}
+
+.chapter-list li strong {
+  font-weight: 600;
+  color: var(--temple-wood);
+}
+
+.chapter-list {
+  counter-reset: chapter;
+}
+
+/* ----------------------------------------
+   Footnote Superscript Markers
+   ---------------------------------------- */
+sup {
+  font-size: 0.67em;
+  line-height: 0;
+  position: relative;
+  vertical-align: super;
+}
+
+sup a[role="doc-noteref"] {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pine-shadow);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+
+sup a[role="doc-noteref"]:hover {
+  color: var(--dancheong-red);
+}
+
+.footnote-active {
+  color: var(--dancheong-red) !important;
+  background: rgba(139, 58, 58, 0.06);
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+/* ----------------------------------------
+   Footnote Popup
+   ---------------------------------------- */
+.footnote-popup {
+  position: absolute;
+  max-width: 400px;
+  padding: 20px 24px;
+  background: var(--warm-white);
+  border: 1px solid var(--mist);
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(43, 43, 43, 0.08);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--brushstroke-gray);
+  z-index: 100;
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+.footnote-popup.visible {
+  opacity: 1;
+}
+
+.footnote-popup-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  color: var(--stone-gray);
+  font-size: 14px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+  line-height: 1;
+  font-family: var(--font-body);
+}
+
+.footnote-popup-close:hover {
+  color: var(--ink-black);
+}
+
+.footnote-popup p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.65;
+  font-style: normal;
+}
+
+.footnote-popup p:last-child {
+  margin-bottom: 0;
+}
+
+.footnote-popup a {
+  color: var(--pine-shadow);
+}
+
+.footnote-popup .goto-note {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--pine-shadow);
+}
+
+/* Mobile footnote popup: bottom sheet */
+.footnote-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(43, 43, 43, 0.2);
+  z-index: 99;
+}
+
+.footnote-overlay.visible {
+  display: block;
+}
+
+/* ----------------------------------------
+   Endnotes Section
+   ---------------------------------------- */
+.endnotes {
+  max-width: 680px;
+  margin-left: 8%;
+  margin-top: 96px;
+  padding-top: 0;
+  border-top: none;
+}
+
+.endnotes h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--stone-gray);
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+
+.endnotes-list {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: footnote;
+}
+
+.endnotes-list li {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--brushstroke-gray);
+  margin-bottom: 16px;
+  padding-left: 36px;
+  position: relative;
+}
+
+.endnotes-list li::before {
+  content: counter(footnote);
+  counter-increment: footnote;
+  position: absolute;
+  left: 0;
+  font-weight: 600;
+  color: var(--temple-wood);
+  font-size: 13px;
+}
+
+.endnotes-list li p {
+  margin-bottom: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--brushstroke-gray);
+  font-style: normal;
+}
+
+/* Backlink arrow */
+a[role="doc-backlink"] {
+  color: var(--pine-shadow);
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+a[role="doc-backlink"]:hover {
+  color: var(--pine-shadow-hover);
+}
+
+/* Footnote target highlight */
+.endnotes-list li:target {
+  animation: highlight-note 2s ease;
+}
+
+@keyframes highlight-note {
+  0% { background-color: rgba(139, 58, 58, 0.08); }
+  100% { background-color: transparent; }
+}
+
+/* ----------------------------------------
+   Inline Language Styling
+   ---------------------------------------- */
+.hanja {
+  font-family: var(--font-korean);
+  font-size: 0.95em;
+}
+
+/* ----------------------------------------
+   Cite (Titles)
+   ---------------------------------------- */
+cite {
+  font-style: italic;
+}
+
+/* ----------------------------------------
+   Image Placement Patterns
+   ---------------------------------------- */
+
+/* Full-width image (within content column) */
+.image-full {
+  width: 100%;
+  max-width: 680px;
+  margin: 48px 0;
+}
+
+.image-full img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 2px 12px rgba(43, 43, 43, 0.06);
+}
+
+.image-full figcaption {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--stone-gray);
+  line-height: 1.5;
+  margin-top: 12px;
+  padding-left: 4px;
+}
+
+/* Side image (breaks into right margin on wide screens) */
+.image-margin {
+  margin: 8px 0 24px 0;
+}
+
+.image-margin img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 2px 12px rgba(43, 43, 43, 0.06);
+}
+
+.image-margin figcaption {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--stone-gray);
+  line-height: 1.5;
+  margin-top: 12px;
+  padding-left: 4px;
+}
+
+/* Inline small image */
+.image-inline {
+  width: 200px;
+  float: left;
+  margin: 8px 28px 16px 0;
+}
+
+.image-inline img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 2px 12px rgba(43, 43, 43, 0.06);
+}
+
+.image-inline figcaption {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--stone-gray);
+  line-height: 1.4;
+  margin-top: 8px;
+}
+
+/* ----------------------------------------
+   Page Footer
+   ---------------------------------------- */
+.page-footer {
+  max-width: 680px;
+  margin-left: 8%;
+  margin-top: 80px;
+  padding: 40px 0 60px;
+  border-top: 1px solid var(--mist);
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--stone-gray);
+  line-height: 1.6;
+}
+
+.page-footer p {
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: var(--stone-gray);
+}
+
+.page-footer p:last-child {
+  margin-bottom: 0;
+}
+
+/* ----------------------------------------
+   Reduced Motion
+   ---------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .scroll-indicator {
+    animation: none;
+    opacity: 0.4;
+  }
+
+  .progress-bar {
+    transition: none;
+  }
+
+  .footnote-popup {
+    transition: none;
+  }
+
+  .endnotes-list li:target {
+    animation: none;
+    background-color: rgba(139, 58, 58, 0.08);
+  }
+
+  @keyframes highlight-note {
+    0%, 100% { background-color: rgba(139, 58, 58, 0.08); }
+  }
+}
+
+/* ============================================================
+   RESPONSIVE BREAKPOINTS
+   ============================================================ */
+
+/* Desktop Wide (> 1200px): margin images active */
+@media (min-width: 1101px) {
+  .image-margin {
+    float: right;
+    width: 280px;
+    margin: 8px -160px 24px 32px;
+  }
+}
+
+/* Desktop (900px - 1200px) */
+@media (max-width: 1200px) and (min-width: 900px) {
+  .hero,
+  .abstract,
+  .keywords,
+  section,
+  .endnotes,
+  .page-footer {
+    margin-left: 6%;
+  }
+
+  .section-divider-visible {
+    margin-left: 6%;
+  }
+
+  .image-margin {
+    float: none;
+    width: 100%;
+    max-width: 680px;
+    margin: 48px 0;
+  }
+}
+
+/* Tablet (600px - 899px) */
+@media (max-width: 899px) and (min-width: 600px) {
+  article {
+    padding: 0 32px;
+  }
+
+  .hero,
+  .abstract,
+  .keywords,
+  section,
+  .endnotes,
+  .page-footer {
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .section-divider-visible {
+    margin-left: 0;
+  }
+
+  .hero {
+    padding-bottom: 80px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  section h2 {
+    font-size: 26px;
+  }
+
+  section h3 {
+    font-size: 20px;
+  }
+
+  blockquote {
+    padding-left: 24px;
+  }
+
+  .image-margin {
+    float: none;
+    width: 100%;
+    margin: 40px 0;
+  }
+
+  .image-inline {
+    float: none;
+    width: 100%;
+    margin: 40px 0;
+  }
+}
+
+/* Mobile (< 600px) */
+@media (max-width: 599px) {
+  article {
+    padding: 0 20px;
+  }
+
+  .hero,
+  .abstract,
+  .keywords,
+  section,
+  .endnotes,
+  .page-footer {
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .section-divider-visible {
+    margin-left: 0;
+  }
+
+  .hero {
+    min-height: 80vh;
+    padding-bottom: 60px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  section h2 {
+    font-size: 24px;
+    margin-top: 64px;
+    margin-bottom: 24px;
+  }
+
+  section h3 {
+    font-size: 20px;
+    margin-top: 36px;
+  }
+
+  section p {
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  blockquote {
+    padding-left: 20px;
+    border-left-width: 2px;
+    margin: 32px 0;
+  }
+
+  blockquote p {
+    font-size: 16px;
+  }
+
+  blockquote.verse {
+    padding-left: 24px;
+  }
+
+  .image-margin {
+    float: none;
+    width: 100%;
+    margin: 32px 0;
+  }
+
+  .image-inline {
+    float: none;
+    width: 100%;
+    margin: 32px 0;
+  }
+
+  /* Mobile footnote popup: bottom sheet */
+  .footnote-popup {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    max-width: 100%;
+    border-radius: 12px 12px 0 0;
+    padding: 24px 20px 32px;
+    max-height: 40vh;
+    overflow-y: auto;
+    box-shadow: 0 -4px 24px rgba(43, 43, 43, 0.12);
+    transform: translateY(100%);
+    transition: transform 200ms ease-out, opacity 150ms ease;
+  }
+
+  .footnote-popup.visible {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ============================================================
+   PRINT STYLES
+   ============================================================ */
+@media print {
+  body {
+    background: white;
+    font-size: 11pt;
+    color: #2B2B2B;
+  }
+
+  body::before {
+    display: none;
+  }
+
+  .progress-bar {
+    display: none;
+  }
+
+  .footnote-popup {
+    display: none;
+  }
+
+  .footnote-overlay {
+    display: none;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  article {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .hero,
+  .abstract,
+  .keywords,
+  section,
+  .endnotes,
+  .page-footer {
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-bottom: 40px;
+  }
+
+  h1 {
+    font-size: 22pt;
+  }
+
+  h2 {
+    font-size: 16pt;
+  }
+
+  h3 {
+    font-size: 13pt;
+  }
+
+  a {
+    color: var(--ink-black);
+    text-decoration: none;
+  }
+
+  blockquote {
+    border-left-color: #999;
+    background: transparent;
+    border-image: none;
+  }
+
+  .image-margin {
+    float: none;
+    width: 100%;
+    margin: 24px 0;
+  }
+
+  .image-inline {
+    float: none;
+    width: 100%;
+    margin: 24px 0;
+  }
+
+  /* Page breaks */
+  section h2 {
+    break-before: page;
+  }
+
+  h3 {
+    break-after: avoid;
+  }
+
+  blockquote {
+    break-inside: avoid;
+  }
+
+  .endnotes {
+    break-before: page;
+  }
+
+  .section-divider-visible {
+    display: none;
+  }
+
+  .page-footer {
+    border-top-color: #999;
+  }
+}
+
+/* ============================================================
+   NAVIGATION BAR
+   ============================================================ */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  background: var(--hanji-cream);
+  border-bottom: 1px solid var(--mist);
+  padding: 0 40px;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0;
+  max-width: 1200px;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav li {
+  margin: 0;
+}
+
+.site-nav a {
+  display: block;
+  padding: 12px 24px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--brushstroke-gray);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: color 200ms ease, border-color 200ms ease;
+}
+
+.site-nav a:hover {
+  color: var(--temple-wood);
+}
+
+.site-nav a.active {
+  color: var(--temple-wood);
+  border-bottom-color: var(--dancheong-red);
+}
+
+.view-hidden {
+  display: none;
+}
+
+/* ============================================================
+   DASHBOARD VIEW
+   ============================================================ */
+#dashboard-view {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.dashboard-header {
+  max-width: 680px;
+  margin-top: 48px;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--temple-wood);
+  margin-bottom: 8px;
+}
+
+.dashboard-header .subtitle {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--brushstroke-gray);
+  margin-bottom: 16px;
+}
+
+.dashboard-header .overview {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--ink-black);
+  margin-bottom: 24px;
+}
+
+/* Legend */
+.dashboard-legend {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--brushstroke-gray);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-dot.political { background: var(--dancheong-red); }
+.legend-dot.spiritual { background: var(--pine-shadow); }
+.legend-dot.literary { background: var(--temple-wood); }
+
+/* Dashboard Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ============================================================
+   TIMELINE
+   ============================================================ */
+.timeline-container {
+  position: relative;
+}
+
+.timeline-phase {
+  margin-bottom: 40px;
+}
+
+.timeline-phase-header {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--temple-wood);
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--mist);
+}
+
+.phase-dates {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--stone-gray);
+  margin-left: 12px;
+}
+
+.timeline-event {
+  position: relative;
+  padding: 8px 12px 8px 28px;
+  margin-bottom: 4px;
+  border-left: 2px solid var(--mist);
+  margin-left: 5px;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+  transition: background 150ms ease;
+}
+
+.timeline-event:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-event::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 14px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--hanji-cream);
+}
+
+.timeline-event.thread-political::before {
+  background: var(--dancheong-red);
+  box-shadow: 0 0 0 1px var(--dancheong-red);
+}
+
+.timeline-event.thread-spiritual::before {
+  background: var(--pine-shadow);
+  box-shadow: 0 0 0 1px var(--pine-shadow);
+}
+
+.timeline-event.thread-literary::before {
+  background: var(--temple-wood);
+  box-shadow: 0 0 0 1px var(--temple-wood);
+}
+
+.timeline-event:hover {
+  background: var(--warm-white);
+}
+
+.timeline-event.expanded {
+  background: var(--warm-white);
+}
+
+.timeline-event-date {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--stone-gray);
+  margin-bottom: 2px;
+}
+
+.timeline-event-title {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-black);
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.timeline-event-summary {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--brushstroke-gray);
+  margin-bottom: 0;
+}
+
+.timeline-event-detail {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--brushstroke-gray);
+  margin-top: 8px;
+  padding: 12px 16px;
+  background: var(--hanji-cream);
+  border-left: 2px solid var(--deep-mist);
+  border-radius: 0 4px 4px 0;
+  display: none;
+}
+
+.timeline-event.expanded .timeline-event-detail {
+  display: block;
+}
+
+.timeline-event-location {
+  font-size: 12px;
+  color: var(--pine-shadow);
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.timeline-event-location::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--pine-shadow);
+}
+
+/* ============================================================
+   MAP
+   ============================================================ */
+.map-wrapper {
+  position: sticky;
+  top: 60px;
+}
+
+.map-container {
+  height: 500px;
+  border-radius: 4px;
+  border: 1px solid var(--mist);
+  overflow: hidden;
+  background: var(--warm-white);
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Leaflet popup overrides */
+.leaflet-popup-content-wrapper {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-black);
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(43, 43, 43, 0.12);
+}
+
+.leaflet-popup-content {
+  margin: 16px;
+}
+
+.map-popup-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--temple-wood);
+  margin-bottom: 4px;
+}
+
+.map-popup-dates {
+  font-size: 13px;
+  color: var(--stone-gray);
+  margin-bottom: 8px;
+}
+
+.map-popup-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--brushstroke-gray);
+}
+
+/* ============================================================
+   DASHBOARD RESPONSIVE
+   ============================================================ */
+@media (max-width: 899px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-wrapper {
+    position: relative;
+    top: 0;
+  }
+
+  .map-container {
+    height: 400px;
+  }
+
+  #dashboard-view {
+    padding: 0 32px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 599px) {
+  #dashboard-view {
+    padding: 0 20px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 26px;
+  }
+
+  .map-container {
+    height: 350px;
+  }
+
+  .dashboard-legend {
+    gap: 16px;
+  }
+
+  .site-nav {
+    padding: 0 20px;
+  }
+
+  .site-nav a {
+    padding: 10px 16px;
+    font-size: 15px;
+  }
+}
+
+@media print {
+  .site-nav {
+    display: none;
+  }
+
+  #dashboard-view {
+    display: none;
+  }
+}
