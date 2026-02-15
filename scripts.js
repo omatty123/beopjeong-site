@@ -374,7 +374,7 @@
   ];
 
   var mapLocations = [
-    { id: "seondu-ri", name: "Seondu-ri, Haenam", coords: [34.30, 126.27], description: "Birthplace. 'Land's end' (ttang kkeut). Where the Uldolmok channel races past Jindo Island.", dates: "1932-1947", thread: "spiritual" },
+    { id: "seondu-ri", name: "Seondu-ri, Haenam", coords: [34.59, 126.31], description: "Birthplace. 'Land's end' (ttang kkeut). Where the Uldolmok channel races past Jindo Island.", dates: "1932-1947", thread: "spiritual" },
     { id: "mokpo", name: "Mokpo", coords: [34.79, 126.38], description: "Education. Commercial School and junior college (1947-1955). War-era bookstores where Beopjeong devoured Japanese-language editions.", dates: "1947-1955", thread: "literary" },
     { id: "mirae-sa", name: "Mirae-sa, Tongnyeong", coords: [34.85, 128.43], description: "Postulant period. Received novice precepts from Master Hyobong (1956).", dates: "1956", thread: "spiritual" },
     { id: "ssanggye-sa", name: "Ssanggye-sa, Hadong", coords: [35.27, 127.63], description: "Early training with Hyobong. First used dharma name 'Beopjeong' (September 1956).", dates: "1956", thread: "spiritual" },
