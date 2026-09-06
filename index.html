@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Entry into the Realm of the Beopjeong: The Hwaeom-gyeong as Narrative Architecture in the Prose Essays of Korean Buddhist Master Beopjeong. A scholarly article by Matty Wegehaupt, Lawrence University.">
+  <link rel="canonical" href="https://omatty123.github.io/beopjeong-site/">
+  <meta property="og:url" content="https://omatty123.github.io/beopjeong-site/">
   <meta name="author" content="Matty Wegehaupt">
   <meta name="keywords" content="Beopjeong, Hwaeom-gyeong, Avatamsaka Sutra, Gandavyuha, Korean Buddhism, supil, Korean literary essay, seonjisik, narrative architecture">
 
@@ -36,16 +38,19 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
+<noscript><style>.view-hidden { display: block; }</style></noscript>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <div class="progress-bar" aria-hidden="true"></div>
 
 <nav class="site-nav" aria-label="View navigation">
   <ul>
-    <li><a href="#" class="nav-tab active" data-view="article-view">Article</a></li>
-    <li><a href="#" class="nav-tab" data-view="dashboard-view">Life &amp; Work</a></li>
+    <li><a href="#article" aria-current="page" class="nav-tab active" data-view="article-view">Article</a></li>
+    <li><a href="#dashboard" class="nav-tab" data-view="dashboard-view">Life &amp; Work</a></li>
   </ul>
 </nav>
 
+<main id="main-content" tabindex="-1">
 <div id="article-view">
 <article id="article" lang="en">
 
@@ -54,7 +59,7 @@
        ============================================================ -->
   <header class="hero">
     <figure class="hero-portrait">
-      <img src="images/beopjeong-portrait-2.jpg" alt="Beopjeong Seunim (法頂, 1932-2010)">
+      <img src="images/beopjeong-portrait-2.jpg" alt="Beopjeong Seunim (法頂, 1932-2010)" width="1014" height="1300" fetchpriority="high">
       <figcaption><span lang="ko" class="korean">Beopjeong</span> Seunim (<span lang="ko" class="hanja">法頂</span>, 1932&ndash;2010). Photo courtesy of the Beopjeong Memorial Foundation.</figcaption>
     </figure>
 
@@ -85,9 +90,9 @@
   <!-- ============================================================
        KEYWORDS
        ============================================================ -->
-  <div class="keywords" role="doc-glossary">
+  <div class="keywords">
     <h2 class="sr-only">Keywords</h2>
-    <p><span class="keywords-label">Keywords</span>
+    <p><span class="keywords-label">Keywords</span></p>
     <ul class="keywords-list">
       <li><span lang="ko" class="korean">Beopjeong</span></li>
       <li><cite><span lang="ko" class="korean">Hwaeom-gyeong</span></cite></li>
@@ -99,7 +104,6 @@
       <li><span lang="ko" class="korean">seonjisik</span></li>
       <li>narrative architecture</li>
     </ul>
-    </p>
   </div>
 
   <div class="section-divider-visible" aria-hidden="true"></div>
@@ -107,11 +111,24 @@
   <!-- ============================================================
        SECTION I: Introduction
        ============================================================ -->
+  <nav class="article-contents" aria-label="Article contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#section-1">Introduction: The Missing Voice</a></li>
+      <li><a href="#section-2">Beopjeong and the Hwaeom-gyeong</a></li>
+      <li><a href="#section-3">The Gudoja-Seonjisik Structure</a></li>
+      <li><a href="#section-4">The Concealed Frame</a></li>
+      <li><a href="#section-5">Comparative Perspective</a></li>
+      <li><a href="#section-6">Conclusion</a></li>
+      <li><a href="#notes">Notes and Sources</a></li>
+    </ol>
+  </nav>
+
   <section id="section-1" aria-labelledby="heading-1">
     <h2 id="heading-1">I. Introduction: The Missing Voice</h2>
 
     <figure class="image-inline">
-      <img src="images/beopjeong-portrait.jpg" alt="Beopjeong Seunim (法頂, 1932-2010)">
+      <img src="images/beopjeong-portrait.jpg" alt="Beopjeong Seunim (法頂, 1932-2010)" width="982" height="1300" loading="lazy" decoding="async">
       <figcaption><span lang="ko" class="korean">Beopjeong</span> (<span lang="ko" class="hanja">法頂</span>, 1932&ndash;2010). Photo courtesy of the Beopjeong Memorial Foundation.</figcaption>
     </figure>
 
@@ -139,7 +156,7 @@
     <h2 id="heading-2">II. <span lang="ko" class="korean">Beopjeong</span> and the <cite><span lang="ko" class="korean">Hwaeom-gyeong</span></cite>: A Biographical-Textual Foundation</h2>
 
     <figure class="image-full">
-      <img src="images/avatamsaka-goryeo.jpg" alt="Goryeo Dynasty transcription of the Avatamsaka Sutra, gold and silver calligraphy on indigo paper, 1334" loading="lazy">
+      <img src="images/avatamsaka-goryeo.jpg" alt="Goryeo Dynasty transcription of the Avatamsaka Sutra, gold and silver calligraphy on indigo paper, 1334" loading="lazy" width="1600" height="792" loading="lazy" decoding="async">
       <figcaption>Goryeo Dynasty (1334) transcription of the Avatamsaka Sutra. Silver and gold calligraphy on indigo paper, Zhou version, volume 34. Public domain, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -171,7 +188,7 @@
     <h3 id="heading-2-1">The <cite>Gandavyuha</cite>: Structure and Significance</h3>
 
     <figure class="image-full">
-      <img src="images/manjushri-sudhana.jpg" alt="Borobudur relief depicting Manjushri instructing Sudhana and the bhiksus" loading="lazy">
+      <img src="images/manjushri-sudhana.jpg" alt="Borobudur relief depicting Manjushri instructing Sudhana and the bhiksus" loading="lazy" width="1600" height="1066" loading="lazy" decoding="async">
       <figcaption>Manjushri instructs Sudhana and the bhiksus. Borobudur relief, 9th century, Central Java. Photo: Anandajoti Bhikkhu, CC BY 2.0, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -195,7 +212,7 @@
     <h3 id="heading-3-1">The Core Metaphor</h3>
 
     <figure class="image-margin">
-      <img src="images/avatamsaka-songgwangsa.jpg" alt="Illustration of the Avatamsaka Sutra at Songgwang-sa temple in Suncheon, Korea" loading="lazy">
+      <img src="images/avatamsaka-songgwangsa.jpg" alt="Illustration of the Avatamsaka Sutra at Songgwang-sa temple in Suncheon, Korea" loading="lazy" width="643" height="423" loading="lazy" decoding="async">
       <figcaption>Illustration of the Avatamsaka Sutra at Songgwang-sa temple, Suncheon, Korea. Public domain, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -260,7 +277,7 @@
     <h3 id="heading-3-6">Close Reading: "The Poor Next Door" (PF pp. 188&ndash;191)</h3>
 
     <figure class="image-margin">
-      <img src="images/hanji-window.jpg" alt="A hanji-papered window of a traditional Korean house, showing soft diffused light" loading="lazy">
+      <img src="images/hanji-window.jpg" alt="A hanji-papered window of a traditional Korean house, showing soft diffused light" loading="lazy" width="587" height="768" loading="lazy" decoding="async">
       <figcaption>Hanji-papered window of a traditional Korean house (hanok). Photo: CC BY-SA 3.0, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -339,7 +356,7 @@
     <h2 id="heading-5">V. <span lang="ko" class="korean">Beopjeong</span> in Comparative Perspective</h2>
 
     <figure class="image-full">
-      <img src="images/inwangjesaekdo.jpg" alt="Jeong Seon, Inwangjesaekdo (Clearing After Rain at Mt. Inwang), 1751. Ink on paper." loading="lazy">
+      <img src="images/inwangjesaekdo.jpg" alt="Jeong Seon, Inwangjesaekdo (Clearing After Rain at Mt. Inwang), 1751. Ink on paper." loading="lazy" width="1600" height="929" loading="lazy" decoding="async">
       <figcaption>Jeong Seon (1676&ndash;1759), <cite>Inwangjesaekdo</cite> (Clearing After Rain at Mt. Inwang), 1751. Ink on paper, 79.2 x 138.2 cm. Public domain, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -377,7 +394,7 @@
     <h2 id="heading-6">VI. Conclusion: Entering <span lang="ko" class="korean">Beopjeong</span>'s World</h2>
 
     <figure class="image-full">
-      <img src="images/sudhana-samantabhadra.jpg" alt="Borobudur relief depicting Sudhana meeting the Bodhisattva Samantabhadra" loading="lazy">
+      <img src="images/sudhana-samantabhadra.jpg" alt="Borobudur relief depicting Sudhana meeting the Bodhisattva Samantabhadra" loading="lazy" width="1600" height="873" loading="lazy" decoding="async">
       <figcaption>Sudhana meets Samantabhadra. Borobudur relief, 9th century, Central Java. The culminating encounter of the Gandavyuha pilgrimage. Photo: Anandajoti Bhikkhu, CC BY 2.0, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -394,7 +411,7 @@
     <p>As this article also demonstrates, the existing English-language scholarship on modern Korean Buddhism, modern Korean literature, and the <cite>Avatamsaka</cite> tradition provides rich contexts for understanding <span lang="ko" class="korean">Beopjeong</span>'s achievement, yet none of these fields has engaged with his work. <span lang="ko" class="korean">Beopjeong</span>'s absence from <cite>Makers of Modern Korean Buddhism</cite>, from <cite>Writers of the Winter Republic</cite>, from the pages of the <cite>Journal of Korean Religions</cite> itself, is not merely a gap. It is a distortion, one that renders the English-language account of modern Korean culture, in the words of one Korean literary critic, "at least partially unrecognizable."<sup><a href="#fn61" id="fnref61" role="doc-noteref" aria-label="Footnote 61">[61]</a></sup></p>
 
     <figure class="image-full">
-      <img src="images/gilsangsa.jpg" alt="Gilsang-sa Temple, Seoul, founded by Beopjeong in 1997" loading="lazy">
+      <img src="images/gilsangsa.jpg" alt="Gilsang-sa Temple, Seoul, founded by Beopjeong in 1997" loading="lazy" width="1600" height="1066" loading="lazy" decoding="async">
       <figcaption><span lang="ko" class="korean">Gilsang-sa</span> Temple (<span lang="ko">길상사</span>), Seoul. Founded by <span lang="ko" class="korean">Beopjeong</span> in 1997 from a donated estate. Photo: S_h_y_numis, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
     </figure>
 
@@ -408,258 +425,259 @@
        ============================================================ -->
   <section id="notes" class="endnotes" role="doc-endnotes" aria-labelledby="heading-notes">
     <h2 id="heading-notes">Notes</h2>
+    <p class="source-help">Linked titles open publisher pages, catalog records, or publisher PDFs. Catalog access does not imply free full text. Citations without a verified online destination remain in print form.</p>
 
     <ol class="endnotes-list">
-      <li id="fn1" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>'s <cite><span lang="ko" class="korean">Musoyu</span></cite> (1976) was selected as one of Korea's most important books of the twentieth century by multiple national surveys. For the claim that his works of the 1970s were among "the two most highly regarded books of the decade," see the translator's introduction to <cite>Pure and Fragrant</cite>, 21. <a href="#fnref1" role="doc-backlink" aria-label="Back to footnote 1">&#8617;</a></p>
+      <li id="fn1" role="doc-endnote" data-note-label="1">
+        <p><span lang="ko" class="korean">Beopjeong</span>'s <cite><span lang="ko" class="korean">Musoyu</span></cite> (1976) was selected as one of Korea's most important books of the twentieth century by multiple national surveys. For the claim that his works of the 1970s were among "the two most highly regarded books of the decade," see the translator's introduction to <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 21. <a href="#fnref1" role="doc-backlink" aria-label="Back to footnote 1">&#8617;</a></p>
       </li>
 
-      <li id="fn1a" role="doc-endnote">
+      <li id="fn1a" role="doc-endnote" data-note-label="1a">
         <p>"South Korean President Pays Respect to Ven. <span lang="ko" class="korean">Beopjeong</span>," <cite>Buddhist Channel</cite>, March 14, 2010; "President Lee Pays Tribute to Late <span lang="ko" class="korean">Beopjeong</span> Monk," <cite>Korea Times</cite>, March 23, 2010. <a href="#fnref1a" role="doc-backlink" aria-label="Back to footnote 1a">&#8617;</a></p>
       </li>
 
-      <li id="fn2" role="doc-endnote">
-        <p>Jin Y. Park, ed., <cite>Makers of Modern Korean Buddhism</cite> (Albany: SUNY Press, 2009). The Seon masters treated as chapter subjects are <span lang="ko" class="korean">Kyŏnghŏ</span>, <span lang="ko" class="korean">Man'gong</span>, <span lang="ko" class="korean">Hanam</span>, <span lang="ko" class="korean">Sŏngch'ŏl</span>, and <span lang="ko" class="korean">Daehaeng</span>. <a href="#fnref2" role="doc-backlink" aria-label="Back to footnote 2">&#8617;</a></p>
+      <li id="fn2" role="doc-endnote" data-note-label="2">
+        <p>Jin Y. Park, ed., <cite><a href="https://www.jstor.org/stable/jj.18253314">Makers of Modern Korean Buddhism</a></cite> (Albany: SUNY Press, 2009). The Seon masters treated as chapter subjects are <span lang="ko" class="korean">Kyŏnghŏ</span>, <span lang="ko" class="korean">Man'gong</span>, <span lang="ko" class="korean">Hanam</span>, <span lang="ko" class="korean">Sŏngch'ŏl</span>, and <span lang="ko" class="korean">Daehaeng</span>. <a href="#fnref2" role="doc-backlink" aria-label="Back to footnote 2">&#8617;</a></p>
       </li>
 
-      <li id="fn3" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, <cite>May All Beings Be Happy: The Selected Dharma Sayings of <span lang="ko" class="korean">Beop Jeong</span></cite>, ed. Shiva Ryu, trans. Matty Wegehaupt (Seoul: The Good Life, 2006); <span lang="ko" class="korean">Beopjeong</span>, <cite>The Sound of Water, the Sound of Wind</cite>, trans. Brian Barry (Fremont, CA: Jain Publishing, 2010); <span lang="ko" class="korean">Beopjeong</span>, <cite>Meditations of a Zen Master</cite>, trans. David Bannon (Bilingual Library, 2012); <span lang="ko" class="korean">Beopjeong</span>, <cite>Pure and Fragrant: The Prose Anthology of Korean Buddhist Master <span lang="ko" class="korean">Beopjeong</span></cite>, trans. Matty Wegehaupt (Seoul: Jogye Order of Korean Buddhism, 2021). Disclosure: the author of this article is the translator of the first and last of these volumes. <a href="#fnref3" role="doc-backlink" aria-label="Back to footnote 3">&#8617;</a></p>
+      <li id="fn3" role="doc-endnote" data-note-label="3">
+        <p><span lang="ko" class="korean">Beopjeong</span>, <cite><a href="https://www.yes24.com/Product/goods/1997347">May All Beings Be Happy: The Selected Dharma Sayings of <span lang="ko" class="korean">Beop Jeong</span></a></cite>, ed. Shiva Ryu, trans. Matty Wegehaupt (Seoul: The Good Life, 2006); <span lang="ko" class="korean">Beopjeong</span>, <cite><a href="https://ltikorea.or.kr/kr/board/press/boardView.do?bbsIdx=7455">The Sound of Water, the Sound of Wind</a></cite>, trans. Brian Barry (Fremont, CA: Jain Publishing, 2010); <span lang="ko" class="korean">Beopjeong</span>, <cite>Meditations of a Zen Master</cite>, trans. David Bannon (Bilingual Library, 2012); <span lang="ko" class="korean">Beopjeong</span>, <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943">Pure and Fragrant: The Prose Anthology of Korean Buddhist Master <span lang="ko" class="korean">Beopjeong</span></a></cite>, trans. Matty Wegehaupt (Seoul: Jogye Order of Korean Buddhism, 2021). Disclosure: the author of this article is the translator of the first and last of these volumes. <a href="#fnref3" role="doc-backlink" aria-label="Back to footnote 3">&#8617;</a></p>
       </li>
 
-      <li id="fn4" role="doc-endnote">
-        <p>Matty Wegehaupt, "Translator's Introduction," in <span lang="ko" class="korean">Beopjeong</span>, <cite>Pure and Fragrant</cite>, 23. <a href="#fnref4" role="doc-backlink" aria-label="Back to footnote 4">&#8617;</a></p>
+      <li id="fn4" role="doc-endnote" data-note-label="4">
+        <p>Matty Wegehaupt, "Translator's Introduction," in <span lang="ko" class="korean">Beopjeong</span>, <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 23. <a href="#fnref4" role="doc-backlink" aria-label="Back to footnote 4">&#8617;</a></p>
       </li>
 
-      <li id="fn5" role="doc-endnote">
-        <p><span lang="ko" class="korean">Kim Jongwan</span>, ed., <cite lang="ko"><span lang="ko" class="korean">Dasi ingneun uri supil</span></cite> [Reading Our Essays Again] (Seoul: <span lang="ko" class="korean">Euryu munhwasa</span>, 2004). Cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 22&ndash;23. <a href="#fnref5" role="doc-backlink" aria-label="Back to footnote 5">&#8617;</a></p>
+      <li id="fn5" role="doc-endnote" data-note-label="5">
+        <p><span lang="ko" class="korean">Kim Jongwan</span>, ed., <cite lang="ko"><span lang="ko" class="korean">Dasi ingneun uri supil</span></cite> [Reading Our Essays Again] (Seoul: <span lang="ko" class="korean">Euryu munhwasa</span>, 2004). Cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 22&ndash;23. <a href="#fnref5" role="doc-backlink" aria-label="Back to footnote 5">&#8617;</a></p>
       </li>
 
-      <li id="fn6" role="doc-endnote">
-        <p>See note 3 above. <a href="#fnref6" role="doc-backlink" aria-label="Back to footnote 6">&#8617;</a></p>
+      <li id="fn6" role="doc-endnote" data-note-label="6">
+        <p>See <a href="#fn3">note 3</a> above. <a href="#fnref6" role="doc-backlink" aria-label="Back to footnote 6">&#8617;</a></p>
       </li>
 
-      <li id="fn7" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 10&ndash;11. <a href="#fnref7" role="doc-backlink" aria-label="Back to footnote 7">&#8617;</a></p>
+      <li id="fn7" role="doc-endnote" data-note-label="7">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 10&ndash;11. <a href="#fnref7" role="doc-backlink" aria-label="Back to footnote 7">&#8617;</a></p>
       </li>
 
-      <li id="fn8" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "Encounters," in <cite>Pure and Fragrant</cite>, 43. <a href="#fnref8" role="doc-backlink" aria-label="Back to footnote 8">&#8617;</a></p>
+      <li id="fn8" role="doc-endnote" data-note-label="8">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "Encounters," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 43. <a href="#fnref8" role="doc-backlink" aria-label="Back to footnote 8">&#8617;</a></p>
       </li>
 
-      <li id="fn9" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 11&ndash;12. The original essay appeared as <span lang="ko" class="korean">Beopjeong</span>, "The Book I Read That Summer," <cite><span lang="ko" class="korean">Dong-a Ilbo</span></cite>, August 2, 1972. <a href="#fnref9" role="doc-backlink" aria-label="Back to footnote 9">&#8617;</a></p>
+      <li id="fn9" role="doc-endnote" data-note-label="9">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 11&ndash;12. The original essay appeared as <span lang="ko" class="korean">Beopjeong</span>, "The Book I Read That Summer," <cite><span lang="ko" class="korean">Dong-a Ilbo</span></cite>, August 2, 1972. <a href="#fnref9" role="doc-backlink" aria-label="Back to footnote 9">&#8617;</a></p>
       </li>
 
-      <li id="fn10" role="doc-endnote">
-        <p>Ibid. <a href="#fnref10" role="doc-backlink" aria-label="Back to footnote 10">&#8617;</a></p>
+      <li id="fn10" role="doc-endnote" data-note-label="10">
+        <p><a href="#fn9" aria-label="Source in note 9">Ibid.</a> <a href="#fnref10" role="doc-backlink" aria-label="Back to footnote 10">&#8617;</a></p>
       </li>
 
-      <li id="fn11" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 12. <a href="#fnref11" role="doc-backlink" aria-label="Back to footnote 11">&#8617;</a></p>
+      <li id="fn11" role="doc-endnote" data-note-label="11">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 12. <a href="#fnref11" role="doc-backlink" aria-label="Back to footnote 11">&#8617;</a></p>
       </li>
 
-      <li id="fn12" role="doc-endnote">
-        <p>Ibid., 12, note 20. <a href="#fnref12" role="doc-backlink" aria-label="Back to footnote 12">&#8617;</a></p>
+      <li id="fn12" role="doc-endnote" data-note-label="12">
+        <p><a href="#fn11" aria-label="Source in note 11">Ibid.</a>, 12, note 20. <a href="#fnref12" role="doc-backlink" aria-label="Back to footnote 12">&#8617;</a></p>
       </li>
 
-      <li id="fn13" role="doc-endnote">
-        <p>Douglas E. Osto, <cite>Power, Wealth and Women in Indian Mahayana Buddhism: The Gandavyuha-sutra</cite> (London: Routledge, 2008). <a href="#fnref13" role="doc-backlink" aria-label="Back to footnote 13">&#8617;</a></p>
+      <li id="fn13" role="doc-endnote" data-note-label="13">
+        <p>Douglas E. Osto, <cite><a href="https://www.routledge.com/Power-Wealth-and-Women-in-Indian-Mahayana-Buddhism-The-Gandavyuha-sutra/Osto/p/book/9780415500081">Power, Wealth and Women in Indian Mahayana Buddhism: The Gandavyuha-sutra</a></cite> (London: Routledge, 2008). <a href="#fnref13" role="doc-backlink" aria-label="Back to footnote 13">&#8617;</a></p>
       </li>
 
-      <li id="fn14" role="doc-endnote">
-        <p>Peter Alan Roberts, in his translation of the <cite>Gandavyuha</cite> for 84000: Translating the Words of the Buddha, renders the title as "The Stem Array," noting that the intended meaning "could well have been 'an array of parts' or, more freely, 'a series of episodes.'" See also Osto, <cite>Power, Wealth and Women</cite>, on the title's etymology. <a href="#fnref14" role="doc-backlink" aria-label="Back to footnote 14">&#8617;</a></p>
+      <li id="fn14" role="doc-endnote" data-note-label="14">
+        <p>Peter Alan Roberts, in his translation of the <cite>Gandavyuha</cite> for <a href="https://84000.co/translation/toh44-45">84000: Translating the Words of the Buddha</a>, renders the title as "The Stem Array," noting that the intended meaning "could well have been 'an array of parts' or, more freely, 'a series of episodes.'" See also Osto, <cite>Power, Wealth and Women</cite>, on the title's etymology. <a href="#fnref14" role="doc-backlink" aria-label="Back to footnote 14">&#8617;</a></p>
       </li>
 
-      <li id="fn15" role="doc-endnote">
-        <p>Jan Fontein, <cite>The Pilgrimage of Sudhana: A Study of Gandavyuha Illustrations in China, Japan and Java</cite> (The Hague: Mouton, 1967). See also Fontein, <cite>Entering the Dharmadhatu: A Study of the Gandavyuha Reliefs of Borobudur</cite> (Leiden: Brill, 2012). <a href="#fnref15" role="doc-backlink" aria-label="Back to footnote 15">&#8617;</a></p>
+      <li id="fn15" role="doc-endnote" data-note-label="15">
+        <p>Jan Fontein, <cite>The Pilgrimage of Sudhana: A Study of Gandavyuha Illustrations in China, Japan and Java</cite> (The Hague: Mouton, 1967). See also Fontein, <cite><a href="https://www.degruyterbrill.com/document/isbn/9789004223486/html">Entering the Dharmadhatu: A Study of the Gandavyuha Reliefs of Borobudur</a></cite> (Leiden: Brill, 2012). <a href="#fnref15" role="doc-backlink" aria-label="Back to footnote 15">&#8617;</a></p>
       </li>
 
-      <li id="fn16" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 17. <a href="#fnref16" role="doc-backlink" aria-label="Back to footnote 16">&#8617;</a></p>
+      <li id="fn16" role="doc-endnote" data-note-label="16">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 17. <a href="#fnref16" role="doc-backlink" aria-label="Back to footnote 16">&#8617;</a></p>
       </li>
 
-      <li id="fn17" role="doc-endnote">
-        <p>Ibid., 17&ndash;18. <a href="#fnref17" role="doc-backlink" aria-label="Back to footnote 17">&#8617;</a></p>
+      <li id="fn17" role="doc-endnote" data-note-label="17">
+        <p><a href="#fn16" aria-label="Source in note 16">Ibid.</a>, 17&ndash;18. <a href="#fnref17" role="doc-backlink" aria-label="Back to footnote 17">&#8617;</a></p>
       </li>
 
-      <li id="fn18" role="doc-endnote">
-        <p>Robert E. Buswell, <cite>Tracing Back the Radiance: <span lang="ko" class="korean">Chinul</span>'s Korean Way of Zen</cite> (Honolulu: University of Hawai'i Press, 1991). <a href="#fnref18" role="doc-backlink" aria-label="Back to footnote 18">&#8617;</a></p>
+      <li id="fn18" role="doc-endnote" data-note-label="18">
+        <p>Robert E. Buswell, <cite><a href="https://uhpress.hawaii.edu/title/tracing-back-the-radiance-chinuls-korean-way-of-zen/?attribute_pa_format=paperback">Tracing Back the Radiance: <span lang="ko" class="korean">Chinul</span>'s Korean Way of Zen</a></cite> (Honolulu: University of Hawai'i Press, 1991). <a href="#fnref18" role="doc-backlink" aria-label="Back to footnote 18">&#8617;</a></p>
       </li>
 
-      <li id="fn19" role="doc-endnote">
-        <p>Robert M. Gimello, "Li T'ung-hsuan and the Practical Dimensions of Hua-yen," in <cite>Studies in Ch'an and Hua-yen</cite>, ed. Robert M. Gimello and Peter N. Gregory (Honolulu: University of Hawai'i Press, 1983), 321&ndash;390. <a href="#fnref19" role="doc-backlink" aria-label="Back to footnote 19">&#8617;</a></p>
+      <li id="fn19" role="doc-endnote" data-note-label="19">
+        <p>Robert M. Gimello, "Li T'ung-hsuan and the Practical Dimensions of Hua-yen," in <cite><a href="https://uhpress.hawaii.edu/title/studies-in-chan-and-hua-yen/">Studies in Ch'an and Hua-yen</a></cite>, ed. Robert M. Gimello and Peter N. Gregory (Honolulu: University of Hawai'i Press, 1983), 321&ndash;390. <a href="#fnref19" role="doc-backlink" aria-label="Back to footnote 19">&#8617;</a></p>
       </li>
 
-      <li id="fn20" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 17. <a href="#fnref20" role="doc-backlink" aria-label="Back to footnote 20">&#8617;</a></p>
+      <li id="fn20" role="doc-endnote" data-note-label="20">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 17. <a href="#fnref20" role="doc-backlink" aria-label="Back to footnote 20">&#8617;</a></p>
       </li>
 
-      <li id="fn21" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "To the Juniors of <span lang="ko" class="korean">Gayasan</span> Mountain," in <cite lang="ko"><span lang="ko" class="korean">Teongbin chungman</span></cite> [Totally Empty Abundance] (Seoul: <span lang="ko" class="korean">Samtoh</span>, 1989), 171. Cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 17&ndash;18. <a href="#fnref21" role="doc-backlink" aria-label="Back to footnote 21">&#8617;</a></p>
+      <li id="fn21" role="doc-endnote" data-note-label="21">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "To the Juniors of <span lang="ko" class="korean">Gayasan</span> Mountain," in <cite lang="ko"><span lang="ko" class="korean">Teongbin chungman</span></cite> [Totally Empty Abundance] (Seoul: <span lang="ko" class="korean">Samtoh</span>, 1989), 171. Cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 17&ndash;18. <a href="#fnref21" role="doc-backlink" aria-label="Back to footnote 21">&#8617;</a></p>
       </li>
 
-      <li id="fn22" role="doc-endnote">
-        <p>Ibid. <a href="#fnref22" role="doc-backlink" aria-label="Back to footnote 22">&#8617;</a></p>
+      <li id="fn22" role="doc-endnote" data-note-label="22">
+        <p><a href="#fn21" aria-label="Source in note 21">Ibid.</a> <a href="#fnref22" role="doc-backlink" aria-label="Back to footnote 22">&#8617;</a></p>
       </li>
 
-      <li id="fn23" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 13&ndash;14. <a href="#fnref23" role="doc-backlink" aria-label="Back to footnote 23">&#8617;</a></p>
+      <li id="fn23" role="doc-endnote" data-note-label="23">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 13&ndash;14. <a href="#fnref23" role="doc-backlink" aria-label="Back to footnote 23">&#8617;</a></p>
       </li>
 
-      <li id="fn24" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "Encounters," in <cite>Pure and Fragrant</cite>, 43. <a href="#fnref24" role="doc-backlink" aria-label="Back to footnote 24">&#8617;</a></p>
+      <li id="fn24" role="doc-endnote" data-note-label="24">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "Encounters," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 43. <a href="#fnref24" role="doc-backlink" aria-label="Back to footnote 24">&#8617;</a></p>
       </li>
 
-      <li id="fn25" role="doc-endnote">
-        <p>Ibid. <a href="#fnref25" role="doc-backlink" aria-label="Back to footnote 25">&#8617;</a></p>
+      <li id="fn25" role="doc-endnote" data-note-label="25">
+        <p><a href="#fn24" aria-label="Source in note 24">Ibid.</a> <a href="#fnref25" role="doc-backlink" aria-label="Back to footnote 25">&#8617;</a></p>
       </li>
 
-      <li id="fn26" role="doc-endnote">
-        <p>Ibid. <a href="#fnref26" role="doc-backlink" aria-label="Back to footnote 26">&#8617;</a></p>
+      <li id="fn26" role="doc-endnote" data-note-label="26">
+        <p><a href="#fn24" aria-label="Source in note 24">Ibid.</a> <a href="#fnref26" role="doc-backlink" aria-label="Back to footnote 26">&#8617;</a></p>
       </li>
 
-      <li id="fn27" role="doc-endnote">
-        <p>Ibid., 44. <a href="#fnref27" role="doc-backlink" aria-label="Back to footnote 27">&#8617;</a></p>
+      <li id="fn27" role="doc-endnote" data-note-label="27">
+        <p><a href="#fn24" aria-label="Source in note 24">Ibid.</a>, 44. <a href="#fnref27" role="doc-backlink" aria-label="Back to footnote 27">&#8617;</a></p>
       </li>
 
-      <li id="fn28" role="doc-endnote">
-        <p>Shiva Ryu, "Humanity, An Existence Born to Be Happy," in <span lang="ko" class="korean">Beopjeong</span>, <cite>May All Beings Be Happy</cite>, 21&ndash;23. <a href="#fnref28" role="doc-backlink" aria-label="Back to footnote 28">&#8617;</a></p>
+      <li id="fn28" role="doc-endnote" data-note-label="28">
+        <p>Shiva Ryu, "Humanity, An Existence Born to Be Happy," in <span lang="ko" class="korean">Beopjeong</span>, <cite><a href="https://www.yes24.com/Product/goods/1997347">May All Beings Be Happy</a></cite>, 21&ndash;23. <a href="#fnref28" role="doc-backlink" aria-label="Back to footnote 28">&#8617;</a></p>
       </li>
 
-      <li id="fn29" role="doc-endnote">
-        <p>Ibid., 24&ndash;27. <a href="#fnref29" role="doc-backlink" aria-label="Back to footnote 29">&#8617;</a></p>
+      <li id="fn29" role="doc-endnote" data-note-label="29">
+        <p><a href="#fn28" aria-label="Source in note 28">Ibid.</a>, 24&ndash;27. <a href="#fnref29" role="doc-backlink" aria-label="Back to footnote 29">&#8617;</a></p>
       </li>
 
-      <li id="fn30" role="doc-endnote">
-        <p>Ibid., 28. <a href="#fnref30" role="doc-backlink" aria-label="Back to footnote 30">&#8617;</a></p>
+      <li id="fn30" role="doc-endnote" data-note-label="30">
+        <p><a href="#fn28" aria-label="Source in note 28">Ibid.</a>, 28. <a href="#fnref30" role="doc-backlink" aria-label="Back to footnote 30">&#8617;</a></p>
       </li>
 
-      <li id="fn31" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 18. <a href="#fnref31" role="doc-backlink" aria-label="Back to footnote 31">&#8617;</a></p>
+      <li id="fn31" role="doc-endnote" data-note-label="31">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 18. <a href="#fnref31" role="doc-backlink" aria-label="Back to footnote 31">&#8617;</a></p>
       </li>
 
-      <li id="fn32" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "Buds Sprouting in the Trees," in <cite>Pure and Fragrant</cite>, 140. <a href="#fnref32" role="doc-backlink" aria-label="Back to footnote 32">&#8617;</a></p>
+      <li id="fn32" role="doc-endnote" data-note-label="32">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "Buds Sprouting in the Trees," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 140. <a href="#fnref32" role="doc-backlink" aria-label="Back to footnote 32">&#8617;</a></p>
       </li>
 
-      <li id="fn33" role="doc-endnote">
-        <p>Ibid., 141. <a href="#fnref33" role="doc-backlink" aria-label="Back to footnote 33">&#8617;</a></p>
+      <li id="fn33" role="doc-endnote" data-note-label="33">
+        <p><a href="#fn32" aria-label="Source in note 32">Ibid.</a>, 141. <a href="#fnref33" role="doc-backlink" aria-label="Back to footnote 33">&#8617;</a></p>
       </li>
 
-      <li id="fn34" role="doc-endnote">
-        <p>Ibid., 143. The Villa anecdote concerns a conversation between Villa and Alvarado at a festival. <a href="#fnref34" role="doc-backlink" aria-label="Back to footnote 34">&#8617;</a></p>
+      <li id="fn34" role="doc-endnote" data-note-label="34">
+        <p><a href="#fn32" aria-label="Source in note 32">Ibid.</a>, 143. The Villa anecdote concerns a conversation between Villa and Alvarado at a festival. <a href="#fnref34" role="doc-backlink" aria-label="Back to footnote 34">&#8617;</a></p>
       </li>
 
-      <li id="fn35" role="doc-endnote">
-        <p>Ibid., 143. <a href="#fnref35" role="doc-backlink" aria-label="Back to footnote 35">&#8617;</a></p>
+      <li id="fn35" role="doc-endnote" data-note-label="35">
+        <p><a href="#fn32" aria-label="Source in note 32">Ibid.</a>, 143. <a href="#fnref35" role="doc-backlink" aria-label="Back to footnote 35">&#8617;</a></p>
       </li>
 
-      <li id="fn36" role="doc-endnote">
-        <p>Ibid., 144. <a href="#fnref36" role="doc-backlink" aria-label="Back to footnote 36">&#8617;</a></p>
+      <li id="fn36" role="doc-endnote" data-note-label="36">
+        <p><a href="#fn32" aria-label="Source in note 32">Ibid.</a>, 144. <a href="#fnref36" role="doc-backlink" aria-label="Back to footnote 36">&#8617;</a></p>
       </li>
 
-      <li id="fn37" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "The Poor Next Door," in <cite>Pure and Fragrant</cite>, 188. <a href="#fnref37" role="doc-backlink" aria-label="Back to footnote 37">&#8617;</a></p>
+      <li id="fn37" role="doc-endnote" data-note-label="37">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "The Poor Next Door," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 188. <a href="#fnref37" role="doc-backlink" aria-label="Back to footnote 37">&#8617;</a></p>
       </li>
 
-      <li id="fn38" role="doc-endnote">
-        <p>Ibid. <a href="#fnref38" role="doc-backlink" aria-label="Back to footnote 38">&#8617;</a></p>
+      <li id="fn38" role="doc-endnote" data-note-label="38">
+        <p><a href="#fn37" aria-label="Source in note 37">Ibid.</a> <a href="#fnref38" role="doc-backlink" aria-label="Back to footnote 38">&#8617;</a></p>
       </li>
 
-      <li id="fn39" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 22. <a href="#fnref39" role="doc-backlink" aria-label="Back to footnote 39">&#8617;</a></p>
+      <li id="fn39" role="doc-endnote" data-note-label="39">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 22. <a href="#fnref39" role="doc-backlink" aria-label="Back to footnote 39">&#8617;</a></p>
       </li>
 
-      <li id="fn40" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "The Poor Next Door," in <cite>Pure and Fragrant</cite>, 190. <a href="#fnref40" role="doc-backlink" aria-label="Back to footnote 40">&#8617;</a></p>
+      <li id="fn40" role="doc-endnote" data-note-label="40">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "The Poor Next Door," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 190. <a href="#fnref40" role="doc-backlink" aria-label="Back to footnote 40">&#8617;</a></p>
       </li>
 
-      <li id="fn41" role="doc-endnote">
-        <p>Ibid., 191. <a href="#fnref41" role="doc-backlink" aria-label="Back to footnote 41">&#8617;</a></p>
+      <li id="fn41" role="doc-endnote" data-note-label="41">
+        <p><a href="#fn40" aria-label="Source in note 40">Ibid.</a>, 191. <a href="#fnref41" role="doc-backlink" aria-label="Back to footnote 41">&#8617;</a></p>
       </li>
 
-      <li id="fn42" role="doc-endnote">
-        <p>Sharon A. Suh, <cite>Silver Screen Buddha: Buddhism in Asian and Western Film</cite> (London: Bloomsbury, 2015), 138&ndash;139. Suh discusses Chang Sun-woo's 1993 film <cite>Passage to Buddha</cite>, a cinematic adaptation of the <cite>Gandavyuha</cite>. Cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 22. <a href="#fnref42" role="doc-backlink" aria-label="Back to footnote 42">&#8617;</a></p>
+      <li id="fn42" role="doc-endnote" data-note-label="42">
+        <p>Sharon A. Suh, <cite><a href="https://relbib.de/Record/1604983175/FulltextSearch">Silver Screen Buddha: Buddhism in Asian and Western Film</a></cite> (London: Bloomsbury, 2015), 138&ndash;139. Suh discusses Chang Sun-woo's 1993 film <cite>Passage to Buddha</cite>, a cinematic adaptation of the <cite>Gandavyuha</cite>. Cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 22. <a href="#fnref42" role="doc-backlink" aria-label="Back to footnote 42">&#8617;</a></p>
       </li>
 
-      <li id="fn43" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "The Eye of Silence," in <cite>Pure and Fragrant</cite>, 275. <a href="#fnref43" role="doc-backlink" aria-label="Back to footnote 43">&#8617;</a></p>
+      <li id="fn43" role="doc-endnote" data-note-label="43">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "The Eye of Silence," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 275. <a href="#fnref43" role="doc-backlink" aria-label="Back to footnote 43">&#8617;</a></p>
       </li>
 
-      <li id="fn44" role="doc-endnote">
-        <p>Ibid. <a href="#fnref44" role="doc-backlink" aria-label="Back to footnote 44">&#8617;</a></p>
+      <li id="fn44" role="doc-endnote" data-note-label="44">
+        <p><a href="#fn43" aria-label="Source in note 43">Ibid.</a> <a href="#fnref44" role="doc-backlink" aria-label="Back to footnote 44">&#8617;</a></p>
       </li>
 
-      <li id="fn45" role="doc-endnote">
-        <p>Ibid., 275&ndash;276. <a href="#fnref45" role="doc-backlink" aria-label="Back to footnote 45">&#8617;</a></p>
+      <li id="fn45" role="doc-endnote" data-note-label="45">
+        <p><a href="#fn43" aria-label="Source in note 43">Ibid.</a>, 275&ndash;276. <a href="#fnref45" role="doc-backlink" aria-label="Back to footnote 45">&#8617;</a></p>
       </li>
 
-      <li id="fn46" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 18. <a href="#fnref46" role="doc-backlink" aria-label="Back to footnote 46">&#8617;</a></p>
+      <li id="fn46" role="doc-endnote" data-note-label="46">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 18. <a href="#fnref46" role="doc-backlink" aria-label="Back to footnote 46">&#8617;</a></p>
       </li>
 
-      <li id="fn47" role="doc-endnote">
-        <p><span lang="ko" class="korean">Beopjeong</span>, "The Eye of Silence," in <cite>Pure and Fragrant</cite>, 276. <a href="#fnref47" role="doc-backlink" aria-label="Back to footnote 47">&#8617;</a></p>
+      <li id="fn47" role="doc-endnote" data-note-label="47">
+        <p><span lang="ko" class="korean">Beopjeong</span>, "The Eye of Silence," in <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 276. <a href="#fnref47" role="doc-backlink" aria-label="Back to footnote 47">&#8617;</a></p>
       </li>
 
-      <li id="fn48" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 19. <a href="#fnref48" role="doc-backlink" aria-label="Back to footnote 48">&#8617;</a></p>
+      <li id="fn48" role="doc-endnote" data-note-label="48">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 19. <a href="#fnref48" role="doc-backlink" aria-label="Back to footnote 48">&#8617;</a></p>
       </li>
 
-      <li id="fn49" role="doc-endnote">
-        <p><span lang="ko" class="korean">Kim Byeong-ik</span>, "<span lang="ko" class="korean">Beopjeongnon</span>" [<span lang="ko" class="korean">Beopjeong</span> Theory], in <span lang="ko" class="korean">Beopjeong</span>, <cite><span lang="ko" class="korean">Musoyu</span></cite> [Without Possession] (Seoul: <span lang="ko" class="korean">Beomusa</span>, 1993), 11. Cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 24. <a href="#fnref49" role="doc-backlink" aria-label="Back to footnote 49">&#8617;</a></p>
+      <li id="fn49" role="doc-endnote" data-note-label="49">
+        <p><span lang="ko" class="korean">Kim Byeong-ik</span>, "<span lang="ko" class="korean">Beopjeongnon</span>" [<span lang="ko" class="korean">Beopjeong</span> Theory], in <span lang="ko" class="korean">Beopjeong</span>, <cite><span lang="ko" class="korean">Musoyu</span></cite> [Without Possession] (Seoul: <span lang="ko" class="korean">Beomusa</span>, 1993), 11. Cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 24. <a href="#fnref49" role="doc-backlink" aria-label="Back to footnote 49">&#8617;</a></p>
       </li>
 
-      <li id="fn50" role="doc-endnote">
-        <p><span lang="ko" class="korean">Jeong Chanju</span>, cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 23. <a href="#fnref50" role="doc-backlink" aria-label="Back to footnote 50">&#8617;</a></p>
+      <li id="fn50" role="doc-endnote" data-note-label="50">
+        <p><span lang="ko" class="korean">Jeong Chanju</span>, cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 23. <a href="#fnref50" role="doc-backlink" aria-label="Back to footnote 50">&#8617;</a></p>
       </li>
 
-      <li id="fn51" role="doc-endnote">
-        <p><span lang="ko" class="korean">Dobeop Seunim</span>, cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>. <a href="#fnref51" role="doc-backlink" aria-label="Back to footnote 51">&#8617;</a></p>
+      <li id="fn51" role="doc-endnote" data-note-label="51">
+        <p><span lang="ko" class="korean">Dobeop Seunim</span>, cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>. <a href="#fnref51" role="doc-backlink" aria-label="Back to footnote 51">&#8617;</a></p>
       </li>
 
-      <li id="fn52" role="doc-endnote">
-        <p><span lang="ko" class="korean">Kim Jongwan</span>, <cite lang="ko"><span lang="ko" class="korean">Dasi ingneun uri supil</span></cite>, 275. Cited in Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 22&ndash;23. <a href="#fnref52" role="doc-backlink" aria-label="Back to footnote 52">&#8617;</a></p>
+      <li id="fn52" role="doc-endnote" data-note-label="52">
+        <p><span lang="ko" class="korean">Kim Jongwan</span>, <cite lang="ko"><span lang="ko" class="korean">Dasi ingneun uri supil</span></cite>, 275. Cited in Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 22&ndash;23. <a href="#fnref52" role="doc-backlink" aria-label="Back to footnote 52">&#8617;</a></p>
       </li>
 
-      <li id="fn53" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 21. <a href="#fnref53" role="doc-backlink" aria-label="Back to footnote 53">&#8617;</a></p>
+      <li id="fn53" role="doc-endnote" data-note-label="53">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 21. <a href="#fnref53" role="doc-backlink" aria-label="Back to footnote 53">&#8617;</a></p>
       </li>
 
-      <li id="fn53a" role="doc-endnote">
-        <p>Jesse Curran, "Thich Nhat Hanh's Poetics of Care," <cite>The Arrow: A Journal of Wakeful Society, Culture, and Politics</cite> 10, no. 1 (Spring 2023). <a href="#fnref53a" role="doc-backlink" aria-label="Back to footnote 53a">&#8617;</a></p>
+      <li id="fn53a" role="doc-endnote" data-note-label="53a">
+        <p>Jesse Curran, <a href="https://arrow-journal.org/wp-content/uploads/2024/01/J.-Curran-Thich-Nhat-Hanhs-Poetics-of-Care.pdf">"Thich Nhat Hanh's Poetics of Care,"</a> <cite>The Arrow: A Journal of Wakeful Society, Culture, and Politics</cite> 10, no. 1 (Spring 2023). <a href="#fnref53a" role="doc-backlink" aria-label="Back to footnote 53a">&#8617;</a></p>
       </li>
 
-      <li id="fn54" role="doc-endnote">
-        <p>On the broader tradition of Korean literary prose miscellanies, see the discussion of <span lang="ko" class="korean">chapki</span> and <span lang="ko" class="korean">shihwa</span> in Bruce Fulton, "Korea's Literary Tradition," Korea Society Monograph Series. <span lang="ko" class="korean">Yi Gyubo</span> (1168&ndash;1241) is among the earliest practitioners of what would become the modern <span lang="ko" class="korean">supil</span>; see also Korean Literature Now (KLWAVE) on <span lang="ko" class="korean">Yi Gyubo</span>'s contemporary relevance. <a href="#fnref54" role="doc-backlink" aria-label="Back to footnote 54">&#8617;</a></p>
+      <li id="fn54" role="doc-endnote" data-note-label="54">
+        <p>On the broader tradition of Korean literary prose miscellanies, see the discussion of <span lang="ko" class="korean">chapki</span> and <span lang="ko" class="korean">shihwa</span> in Bruce Fulton, <a href="https://www.koreasociety.org/images/pdf/KoreanStudies/Monographs_GeneralReading/GettingtoKnowKorea/GTKK%204%20Fulton%20Korea%20Literary%20Tradition.pdf">"Korea's Literary Tradition,"</a> Korea Society Monograph Series. <span lang="ko" class="korean">Yi Gyubo</span> (1168&ndash;1241) is among the earliest practitioners of what would become the modern <span lang="ko" class="korean">supil</span>; see also Korean Literature Now (KLWAVE) on <span lang="ko" class="korean">Yi Gyubo</span>'s contemporary relevance. <a href="#fnref54" role="doc-backlink" aria-label="Back to footnote 54">&#8617;</a></p>
       </li>
 
-      <li id="fn55" role="doc-endnote">
-        <p>Shiva Ryu and Matty Wegehaupt, "Introduction," in <span lang="ko" class="korean">Beopjeong</span>, <cite>May All Beings Be Happy</cite>, 13. <a href="#fnref55" role="doc-backlink" aria-label="Back to footnote 55">&#8617;</a></p>
+      <li id="fn55" role="doc-endnote" data-note-label="55">
+        <p>Shiva Ryu and Matty Wegehaupt, "Introduction," in <span lang="ko" class="korean">Beopjeong</span>, <cite><a href="https://www.yes24.com/Product/goods/1997347">May All Beings Be Happy</a></cite>, 13. <a href="#fnref55" role="doc-backlink" aria-label="Back to footnote 55">&#8617;</a></p>
       </li>
 
-      <li id="fn56" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 25. <a href="#fnref56" role="doc-backlink" aria-label="Back to footnote 56">&#8617;</a></p>
+      <li id="fn56" role="doc-endnote" data-note-label="56">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 25. <a href="#fnref56" role="doc-backlink" aria-label="Back to footnote 56">&#8617;</a></p>
       </li>
 
-      <li id="fn57" role="doc-endnote">
-        <p>Park, <cite>Makers of Modern Korean Buddhism</cite>. See also the discussion in Section I above. <a href="#fnref57" role="doc-backlink" aria-label="Back to footnote 57">&#8617;</a></p>
+      <li id="fn57" role="doc-endnote" data-note-label="57">
+        <p>Park, <cite><a href="https://www.jstor.org/stable/jj.18253314">Makers of Modern Korean Buddhism</a></cite>. See also the discussion in Section I above. <a href="#fnref57" role="doc-backlink" aria-label="Back to footnote 57">&#8617;</a></p>
       </li>
 
-      <li id="fn58" role="doc-endnote">
-        <p>Robert E. Buswell, <cite>The Zen Monastic Experience: Buddhist Practice in Contemporary Korea</cite> (Princeton: Princeton University Press, 1992). <a href="#fnref58" role="doc-backlink" aria-label="Back to footnote 58">&#8617;</a></p>
+      <li id="fn58" role="doc-endnote" data-note-label="58">
+        <p>Robert E. Buswell, <cite><a href="https://www.jstor.org/stable/j.ctv131bw05">The Zen Monastic Experience: Buddhist Practice in Contemporary Korea</a></cite> (Princeton: Princeton University Press, 1992). <a href="#fnref58" role="doc-backlink" aria-label="Back to footnote 58">&#8617;</a></p>
       </li>
 
-      <li id="fn59" role="doc-endnote">
-        <p>Youngju Ryu, <cite>Writers of the Winter Republic: Literature and Resistance in Park Chung Hee's Korea</cite> (Honolulu: University of Hawai'i Press, 2015); Ryu, ed., <cite>Cultures of Yusin: South Korea in the 1970s</cite> (Ann Arbor: University of Michigan Press, 2018). The concept of "informal, peripheral, or alternative" cultures appears in <cite>Cultures of Yusin</cite>. <a href="#fnref59" role="doc-backlink" aria-label="Back to footnote 59">&#8617;</a></p>
+      <li id="fn59" role="doc-endnote" data-note-label="59">
+        <p>Youngju Ryu, <cite><a href="https://uhpress.hawaii.edu/title/writers-of-the-winter-republic-literature-and-resistance-in-park-chung-hees-korea/?attribute_pa_format=paperback">Writers of the Winter Republic: Literature and Resistance in Park Chung Hee's Korea</a></cite> (Honolulu: University of Hawai'i Press, 2015); Ryu, ed., <cite><a href="https://press.umich.edu/Books/C/Cultures-of-Yusin">Cultures of Yusin: South Korea in the 1970s</a></cite> (Ann Arbor: University of Michigan Press, 2018). The concept of "informal, peripheral, or alternative" cultures appears in <cite>Cultures of Yusin</cite>. <a href="#fnref59" role="doc-backlink" aria-label="Back to footnote 59">&#8617;</a></p>
       </li>
 
-      <li id="fn60" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 18. <a href="#fnref60" role="doc-backlink" aria-label="Back to footnote 60">&#8617;</a></p>
+      <li id="fn60" role="doc-endnote" data-note-label="60">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 18. <a href="#fnref60" role="doc-backlink" aria-label="Back to footnote 60">&#8617;</a></p>
       </li>
 
-      <li id="fn61" role="doc-endnote">
-        <p>Wegehaupt, "Translator's Introduction," <cite>Pure and Fragrant</cite>, 23. <a href="#fnref61" role="doc-backlink" aria-label="Back to footnote 61">&#8617;</a></p>
+      <li id="fn61" role="doc-endnote" data-note-label="61">
+        <p>Wegehaupt, "Translator's Introduction," <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943" aria-label="Pure and Fragrant — publisher PDF">Pure and Fragrant</a></cite>, 23. <a href="#fnref61" role="doc-backlink" aria-label="Back to footnote 61">&#8617;</a></p>
       </li>
     </ol>
   </section>
@@ -673,7 +691,7 @@
 </div><!-- /article-view -->
 
 <div id="dashboard-view" class="view-hidden">
-  <div class="dashboard-header">
+  <div class="dashboard-header" id="dashboard" tabindex="-1">
     <h1>The Life of Beopjeong (<span class="hanja" lang="ko">&#27861;&#38914;</span>, 1932&ndash;2010)</h1>
     <p class="subtitle">A Teaching Resource</p>
     <p class="overview">Korean Buddhist monk, essayist, and democracy activist. From a small village at land's end to the center of Korea's democratic resistance, Beopjeong's life wove together spiritual practice, literary production, and political courage across nearly eight decades.</p>
@@ -684,14 +702,22 @@
     </div>
   </div>
   <div class="dashboard-grid">
-    <div class="timeline-container" id="timeline"></div>
-    <div class="map-wrapper">
+
+    <div class="map-wrapper" id="life-map">
+      <h2 class="map-heading">Places in Beopjeong’s life</h2>
+      <label for="place-select">Explore a place</label>
+      <select id="place-select"><option value="">Korea overview</option></select>
+      <p id="map-status" role="status"></p>
       <div class="map-container">
-        <div id="map"></div>
+        <div id="map" role="region" aria-label="Map of places in Beopjeong’s life"></div>
       </div>
+      <p class="map-help">Markers show approximate locations. Dashed lines connect selected places in biographical sequence; they are not travel routes.</p>
+      <a href="#timeline">Skip map and read timeline</a>
     </div>
+    <div class="timeline-container" id="timeline"><noscript><p>The interactive timeline requires JavaScript. The <a href="#section-2">article’s biographical section</a> remains available.</p></noscript></div>
   </div>
 </div><!-- /dashboard-view -->
+</main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="scripts.js"></script>

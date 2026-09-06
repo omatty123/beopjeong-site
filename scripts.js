@@ -1,291 +1,109 @@
-/* ============================================================
-   scripts.js — "Entry into the Realm of the Beopjeong"
-   Reading progress, footnote popups, smooth scroll, highlights
-   ============================================================ */
-
+/* Reading progress and accessible footnote dialogs. */
 (function () {
   'use strict';
-
-  // Check for reduced motion preference
-  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // ----------------------------------------
-  // Reading Progress Bar
-  // ----------------------------------------
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   var progressBar = document.querySelector('.progress-bar');
-
-  function updateProgress() {
-    var scrollTop = window.scrollY || document.documentElement.scrollTop;
-    var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    var progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-    if (progressBar) {
-      progressBar.style.width = progress + '%';
-    }
+  var indicator = document.querySelector('.scroll-indicator');
+  var queued = false;
+  function updateReading() {
+    queued = false;
+    var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    if (progressBar) progressBar.style.transform = 'scaleX(' + (height > 0 ? window.scrollY / height : 0) + ')';
+    if (indicator) indicator.style.opacity = window.scrollY > 200 ? '0' : '';
   }
-
-  window.addEventListener('scroll', updateProgress, { passive: true });
-  updateProgress();
-
-  // ----------------------------------------
-  // Scroll Indicator: hide after scrolling
-  // ----------------------------------------
-  var scrollIndicator = document.querySelector('.scroll-indicator');
-
-  function handleScrollIndicator() {
-    if (!scrollIndicator) return;
-    if (window.scrollY > 200) {
-      scrollIndicator.style.opacity = '0';
-      scrollIndicator.style.pointerEvents = 'none';
-    } else {
-      scrollIndicator.style.opacity = '';
-      scrollIndicator.style.pointerEvents = '';
-    }
+  function scheduleReading() {
+    if (!queued) { queued = true; requestAnimationFrame(updateReading); }
   }
+  window.addEventListener('scroll', scheduleReading, { passive: true });
+  window.addEventListener('resize', scheduleReading);
+  window.addEventListener('hashchange', scheduleReading);
+  updateReading();
 
-  window.addEventListener('scroll', handleScrollIndicator, { passive: true });
-
-  // ----------------------------------------
-  // Footnote Popups
-  // ----------------------------------------
   var activePopup = null;
   var activeMarker = null;
-  var overlay = null;
-
-  // Create overlay element for mobile
-  function getOverlay() {
-    if (!overlay) {
-      overlay = document.createElement('div');
-      overlay.className = 'footnote-overlay';
-      document.body.appendChild(overlay);
-      overlay.addEventListener('click', closePopup);
-    }
-    return overlay;
+  var overlay = document.createElement('div');
+  overlay.className = 'footnote-overlay';
+  document.body.appendChild(overlay);
+  function closePopup(restoreFocus) {
+    var marker = activeMarker;
+    if (activePopup) activePopup.remove();
+    if (marker) { marker.classList.remove('footnote-active'); marker.setAttribute('aria-expanded', 'false'); }
+    activePopup = null;
+    activeMarker = null;
+    overlay.classList.remove('visible');
+    document.getElementById('main-content').inert = false;
+    document.querySelector('.site-nav').inert = false;
+    if (restoreFocus && marker) marker.focus({ preventScroll: true });
   }
+  overlay.addEventListener('click', function () { closePopup(true); });
 
-  function isMobile() {
-    return window.innerWidth < 600;
-  }
-
-  function closePopup() {
-    if (activePopup) {
-      activePopup.classList.remove('visible');
-      setTimeout(function () {
-        if (activePopup && activePopup.parentNode) {
-          activePopup.parentNode.removeChild(activePopup);
-        }
-        activePopup = null;
-      }, prefersReducedMotion ? 0 : 200);
-    }
-    if (activeMarker) {
-      activeMarker.classList.remove('footnote-active');
-      activeMarker = null;
-    }
-    var ov = getOverlay();
-    ov.classList.remove('visible');
-  }
-
-  function createPopup(noteId, marker) {
-    // Close any existing popup first
-    if (activePopup) {
-      closePopup();
-    }
-
-    // Find the endnote content
-    var endnote = document.getElementById(noteId);
-    if (!endnote) return;
-
-    // Get the text content from the endnote
-    var noteContent = endnote.querySelector('p');
-    if (!noteContent) return;
-
-    // Clone the content but strip the backlink
-    var cloned = noteContent.cloneNode(true);
-    var backlinks = cloned.querySelectorAll('a[role="doc-backlink"]');
-    for (var i = 0; i < backlinks.length; i++) {
-      backlinks[i].parentNode.removeChild(backlinks[i]);
-    }
-
-    // Create the popup
+  function openNote(ref) {
+    var note = document.getElementById(ref.hash.slice(1));
+    if (!note) return;
+    closePopup(false);
+    var content = note.querySelector('p').cloneNode(true);
+    content.querySelectorAll('[role="doc-backlink"]').forEach(function (a) { a.remove(); });
     var popup = document.createElement('div');
     popup.className = 'footnote-popup';
     popup.setAttribute('role', 'dialog');
-    popup.setAttribute('aria-label', 'Footnote');
-
-    // Close button
-    var closeBtn = document.createElement('button');
-    closeBtn.className = 'footnote-popup-close';
-    closeBtn.setAttribute('aria-label', 'Close footnote');
-    closeBtn.textContent = '\u00D7';
-    closeBtn.addEventListener('click', function (e) {
-      e.stopPropagation();
-      closePopup();
-    });
-
-    // Content container
-    var contentDiv = document.createElement('div');
-    contentDiv.innerHTML = cloned.innerHTML;
-
-    // "Go to note" link
-    var gotoLink = document.createElement('a');
-    gotoLink.className = 'goto-note';
-    gotoLink.href = '#' + noteId;
-    gotoLink.textContent = 'Go to note \u2192';
-    gotoLink.addEventListener('click', function () {
-      closePopup();
-    });
-
-    popup.appendChild(closeBtn);
-    popup.appendChild(contentDiv);
-    popup.appendChild(gotoLink);
-
-    // Position the popup
-    if (isMobile()) {
-      // Mobile: bottom sheet
-      document.body.appendChild(popup);
-      getOverlay().classList.add('visible');
+    popup.setAttribute('aria-label', ref.getAttribute('aria-label'));
+    var close = document.createElement('button');
+    close.type = 'button'; close.className = 'footnote-popup-close';
+    close.setAttribute('aria-label', 'Close footnote'); close.textContent = '\u00d7';
+    close.addEventListener('click', function () { closePopup(true); });
+    var go = document.createElement('a');
+    go.className = 'goto-note'; go.href = ref.hash; go.textContent = 'Go to note →';
+    popup.append(close, content, go);
+    document.body.appendChild(popup);
+    if (window.innerWidth < 600) {
+      popup.setAttribute('aria-modal', 'true');
+      overlay.classList.add('visible');
+      document.getElementById('main-content').inert = true;
+      document.querySelector('.site-nav').inert = true;
     } else {
-      // Desktop: position near the marker
-      document.body.appendChild(popup);
-      var markerRect = marker.getBoundingClientRect();
-      var popupWidth = 400;
-
-      // Position below and to the right of the marker
-      var left = markerRect.left + window.scrollX;
-      var top = markerRect.bottom + window.scrollY + 8;
-
-      // Ensure popup doesn't overflow right edge
-      if (left + popupWidth > window.innerWidth - 20) {
-        left = window.innerWidth - popupWidth - 20;
-      }
-
-      // Ensure popup doesn't go offscreen left
-      if (left < 20) {
-        left = 20;
-      }
-
-      popup.style.left = left + 'px';
-      popup.style.top = top + 'px';
+      var rect = ref.getBoundingClientRect();
+      popup.style.left = Math.max(20, Math.min(rect.left + window.scrollX, window.innerWidth - 420)) + 'px';
+      popup.style.top = (rect.bottom + window.scrollY + 8) + 'px';
     }
-
-    // Trigger visibility after a frame for transition
-    requestAnimationFrame(function () {
-      popup.classList.add('visible');
+    activePopup = popup; activeMarker = ref;
+    ref.classList.add('footnote-active'); ref.setAttribute('aria-expanded', 'true');
+    popup.classList.add('visible');
+    close.focus({ preventScroll: true });
+  }
+  document.querySelectorAll('[role="doc-noteref"]').forEach(function (ref) {
+    ref.setAttribute('aria-haspopup', 'dialog'); ref.setAttribute('aria-expanded', 'false');
+    ref.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); e.stopPropagation(); openNote(ref);
     });
-
-    // Highlight the marker
-    marker.classList.add('footnote-active');
-
-    activePopup = popup;
-    activeMarker = marker;
-
-    // Focus the close button for keyboard accessibility
-    closeBtn.focus();
-  }
-
-  // Attach click handlers to all footnote references
-  var footnoteRefs = document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i = 0; i < footnoteRefs.length; i++) {
-    (function (ref) {
-      ref.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        var noteId = ref.getAttribute('href').replace('#', '');
-        createPopup(noteId, ref);
-      });
-    })(footnoteRefs[i]);
-  }
-
-  // Close popup on click outside
-  document.addEventListener('click', function (e) {
-    if (activePopup && !activePopup.contains(e.target)) {
-      var isMarker = e.target.closest('a[role="doc-noteref"]');
-      if (!isMarker) {
-        closePopup();
-      }
-    }
   });
-
-  // Close popup on Escape
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && activePopup) {
-      closePopup();
-      if (activeMarker) {
-        activeMarker.focus();
-      }
-    }
-  });
-
-  // ----------------------------------------
-  // Smooth Scroll with Offset for Back-Links
-  // ----------------------------------------
-  var backlinks = document.querySelectorAll('a[role="doc-backlink"]');
-  for (var j = 0; j < backlinks.length; j++) {
-    (function (link) {
-      link.addEventListener('click', function (e) {
-        e.preventDefault();
-        var targetId = link.getAttribute('href').replace('#', '');
-        var target = document.getElementById(targetId);
-        if (target) {
-          var targetPos = target.getBoundingClientRect().top + window.scrollY - 40;
-          if (prefersReducedMotion) {
-            window.scrollTo(0, targetPos);
-          } else {
-            window.scrollTo({
-              top: targetPos,
-              behavior: 'smooth'
-            });
-          }
-        }
-      });
-    })(backlinks[j]);
-  }
-
-  // ----------------------------------------
-  // Footnote Target Highlight on Hash Change
-  // ----------------------------------------
-  function highlightTarget() {
-    var hash = window.location.hash;
-    if (!hash) return;
-    var target = document.querySelector(hash);
-    if (target && target.closest('.endnotes-list')) {
-      // The CSS :target animation handles the highlight
-      // But we also add a brief class for JS-driven highlighting
-      target.style.backgroundColor = 'rgba(139, 58, 58, 0.08)';
-      setTimeout(function () {
-        target.style.backgroundColor = '';
-      }, 2000);
-    }
-  }
-
-  window.addEventListener('hashchange', highlightTarget);
-
-  // Handle the "Go to note" link clicks from within popups
   document.addEventListener('click', function (e) {
-    var gotoNote = e.target.closest('.goto-note');
-    if (gotoNote) {
-      e.preventDefault();
-      closePopup();
-      var targetId = gotoNote.getAttribute('href').replace('#', '');
-      var target = document.getElementById(targetId);
+    var link = e.target.closest('a');
+    if (activePopup && link && activePopup.contains(link) && link.hash && link.origin === location.origin && link.pathname === location.pathname) {
+      var target = document.getElementById(link.hash.slice(1));
       if (target) {
-        var targetPos = target.getBoundingClientRect().top + window.scrollY - 40;
-        if (prefersReducedMotion) {
-          window.scrollTo(0, targetPos);
-        } else {
-          window.scrollTo({
-            top: targetPos,
-            behavior: 'smooth'
-          });
-        }
-        // Update hash for :target styling
-        history.pushState(null, '', '#' + targetId);
-        highlightTarget();
+        e.preventDefault(); var hash = link.hash;
+        closePopup(false); location.hash = hash;
+        target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true });
+        target.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'start' });
       }
+    } else if (activePopup && !activePopup.contains(e.target) && !e.target.closest('[role="doc-noteref"]')) {
+      closePopup(false);
     }
   });
-
+  document.addEventListener('keydown', function (e) {
+    if (!activePopup) return;
+    if (e.key === 'Escape') { e.preventDefault(); closePopup(true); return; }
+    if (e.key === 'Tab' && activePopup.getAttribute('aria-modal') === 'true') {
+      var items = activePopup.querySelectorAll('a[href], button');
+      var first = items[0], last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  window.addEventListener('hashchange', function () { closePopup(false); });
+  window.addEventListener('resize', function () { if (activePopup) closePopup(true); });
 })();
-
 
 /* ============================================================
    Dashboard: Timeline + Map + View Toggle
@@ -382,7 +200,7 @@
     { id: "tongdo-sa", name: "Tongdo-sa, Yangsan", coords: [35.47, 129.06], description: "Buddhist Dictionary compilation. Where Beopjeong experienced the April 19 Revolution.", dates: "1960-1961", thread: "spiritual" },
     { id: "seoul-jongno", name: "Seoul - Jongno", coords: [37.57, 126.99], description: "Political center. Sasangge offices where Beopjeong first met Jang Junha (1963). Site of democratic movement organizing.", dates: "1963-1975", thread: "political" },
     { id: "seoul-bongeunsa", name: "Seoul - Daraehon/Bongeunsa", coords: [37.51, 127.06], description: "Activism base (1963-1975). Six-plus years at Taraehon residence, 'mingling with democracy activists.'", dates: "1963-1975", thread: "political" },
-    { id: "songgwang-sa", name: "Songgwang-sa / Puril-am, Suncheon", coords: [34.98, 127.00], description: "Hermitage rebuilt 1975. Site of 'strategic retreat' after Inhyeokdang and Jang Junha's death. Core essay-writing period.", dates: "1975-2010", thread: "spiritual" },
+    { id: "songgwang-sa", name: "Songgwang-sa / Puril-am, Suncheon", coords: [35.0019, 127.2756], description: "Hermitage rebuilt 1975. Site of 'strategic retreat' after Inhyeokdang and Jang Junha's death. Core essay-writing period.", dates: "1975-2010", thread: "spiritual" },
     { id: "gwangju", name: "Gwangju", coords: [35.16, 126.85], description: "May 17, 1980: Buddhist lecture at Civic Center. Kim Dongsu, who organized the event, killed during the uprising.", dates: "1980", thread: "political" },
     { id: "gilsangsa", name: "Seoul - Gilsang-sa, Seongbuk-dong", coords: [37.60, 127.00], description: "Temple founded 1997. Converted from former Daewongak gisaeng house. Beopjeong's final home. Died here March 11, 2010.", dates: "1997-2010", thread: "spiritual" },
     { id: "gyeongju", name: "Gyeongju", coords: [35.86, 129.22], description: "Pilgrimage site (1957). Visited Bulguk-sa, Seokguram, and other ancient Buddhist sites.", dates: "1957", thread: "spiritual" }
@@ -413,51 +231,41 @@
   var navTabs = document.querySelectorAll('.nav-tab');
   var progressBar = document.querySelector('.progress-bar');
   var dashboardInitialized = false;
+  var map = null;
+  var mapMarkers = {};
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function switchView(viewId) {
-    // Toggle views
-    if (viewId === 'article-view') {
-      articleView.classList.remove('view-hidden');
-      dashboardView.classList.add('view-hidden');
-      if (progressBar) progressBar.style.display = '';
-    } else {
-      articleView.classList.add('view-hidden');
-      dashboardView.classList.remove('view-hidden');
-      if (progressBar) progressBar.style.display = 'none';
-      if (!dashboardInitialized) {
-        initDashboard();
-        dashboardInitialized = true;
-      }
+    var isArticle = viewId === 'article-view';
+    articleView.classList.toggle('view-hidden', !isArticle);
+    dashboardView.classList.toggle('view-hidden', isArticle);
+    if (progressBar) progressBar.style.display = isArticle ? '' : 'none';
+    if (!isArticle && !dashboardInitialized) {
+      initDashboard(); dashboardInitialized = true;
     }
-
-    // Update nav tabs
-    for (var i = 0; i < navTabs.length; i++) {
-      navTabs[i].classList.remove('active');
-      if (navTabs[i].getAttribute('data-view') === viewId) {
-        navTabs[i].classList.add('active');
-      }
-    }
-
-    // Scroll to top
-    window.scrollTo(0, 0);
+    if (!isArticle && map) requestAnimationFrame(function () { map.invalidateSize(); });
+    navTabs.forEach(function (tab) {
+      var active = tab.getAttribute('data-view') === viewId;
+      tab.classList.toggle('active', active);
+      if (active) tab.setAttribute('aria-current', 'page');
+      else tab.removeAttribute('aria-current');
+    });
   }
 
-  // Attach nav tab click handlers
-  for (var i = 0; i < navTabs.length; i++) {
-    (function (tab) {
-      tab.addEventListener('click', function (e) {
-        e.preventDefault();
-        var viewId = tab.getAttribute('data-view');
-        switchView(viewId);
-        history.replaceState(null, '', viewId === 'dashboard-view' ? '#dashboard' : '#');
-      });
-    })(navTabs[i]);
+  function followHash() {
+    var id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { id = ''; }
+    // Dynamic event and phase anchors are built before looking up their targets.
+    var inDashboard = /^(dashboard|dashboard-view|timeline|life-map|event-\d+|phase-[a-z-]+)$/.test(id);
+    if (id === 'main-content') inDashboard = !dashboardView.classList.contains('view-hidden');
+    switchView(inDashboard ? 'dashboard-view' : 'article-view');
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (target) requestAnimationFrame(function () {
+      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    });
   }
-
-  // Check hash on load
-  if (window.location.hash === '#dashboard') {
-    switchView('dashboard-view');
-  }
+  window.addEventListener('hashchange', followHash);
 
   // ========================================
   // TIMELINE RENDERING
@@ -479,24 +287,25 @@
       }
       if (phaseEvents.length === 0) continue;
 
-      html += '<div class="timeline-phase">';
-      html += '<div class="timeline-phase-header">' + phase.label + '<span class="phase-dates">' + phase.dates + '</span></div>';
+      html += '<div class="timeline-phase" id="phase-' + phase.id + '">';
+      html += '<h2 class="timeline-phase-header">' + phase.label + ' <span class="phase-dates">' + phase.dates + '</span></h2>';
 
       for (var j = 0; j < phaseEvents.length; j++) {
         var ev = phaseEvents[j];
         var hasDetail = ev.detail && ev.detail.length > 0;
         var hasLocation = ev.locationId && ev.locationId.length > 0;
 
-        html += '<div class="timeline-event thread-' + ev.thread + '" data-id="' + ev.id + '"';
+        html += '<div class="timeline-event thread-' + ev.thread + '" id="event-' + ev.id + '" data-id="' + ev.id + '"';
         if (hasLocation) html += ' data-location="' + ev.locationId + '"';
         html += '>';
 
         html += '<div class="timeline-event-date">' + escapeHtml(ev.date) + '</div>';
-        html += '<div class="timeline-event-title">' + escapeHtml(ev.title) + '</div>';
+        html += '<h3 class="timeline-event-title"><button type="button" class="timeline-event-button" aria-expanded="false"' + (hasDetail ? ' aria-controls="event-detail-' + ev.id + '"' : '') + '>' + escapeHtml(ev.title) + '</button></h3>';
+        html += '<span class="sr-only">' + escapeHtml(ev.thread) + '</span>';
         html += '<div class="timeline-event-summary">' + escapeHtml(ev.summary) + '</div>';
 
         if (hasDetail) {
-          html += '<div class="timeline-event-detail">' + escapeHtml(ev.detail) + '</div>';
+          html += '<div class="timeline-event-detail" id="event-detail-' + ev.id + '">' + escapeHtml(ev.detail) + '</div>';
         }
 
         if (hasLocation) {
@@ -506,6 +315,7 @@
           }
         }
 
+        html += '<a class="event-permalink" href="#event-' + ev.id + '" aria-label="Link to ' + escapeHtml(ev.date + ': ' + ev.title).replace(/"/g, '&quot;') + '">Link</a>';
         html += '</div>';
       }
 
@@ -518,21 +328,24 @@
     var events = container.querySelectorAll('.timeline-event');
     for (var k = 0; k < events.length; k++) {
       (function (el) {
-        el.addEventListener('click', function () {
+        el.addEventListener('click', function (e) {
+          if (e.target.closest('a')) return;
           // Toggle expand
           var wasExpanded = el.classList.contains('expanded');
           // Collapse all
           var all = container.querySelectorAll('.timeline-event.expanded');
           for (var m = 0; m < all.length; m++) {
             all[m].classList.remove('expanded');
+            all[m].querySelector('button').setAttribute('aria-expanded', 'false');
           }
           if (!wasExpanded) {
             el.classList.add('expanded');
+            el.querySelector('button').setAttribute('aria-expanded', 'true');
           }
 
           // Sync map
           var locId = el.getAttribute('data-location');
-          if (locId && map) {
+          if (locId) {
             panToLocation(locId);
           }
         });
@@ -557,11 +370,11 @@
   // MAP
   // ========================================
 
-  var map = null;
-  var mapMarkers = {};
-
   function initMap() {
-    if (typeof L === 'undefined') return;
+    if (typeof L === 'undefined') {
+      document.getElementById('map-status').textContent = 'The interactive map could not load. The timeline and place descriptions remain available.';
+      return;
+    }
 
     map = L.map('map', {
       scrollWheelZoom: false
@@ -571,7 +384,11 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
       subdomains: 'abcd',
       maxZoom: 19
+    }).on('tileerror', function () {
+      document.getElementById('map-status').textContent = 'Some map tiles could not load. Place descriptions and the timeline remain available.';
     }).addTo(map);
+
+    L.control.scale({ imperial: false }).addTo(map);
 
     // Add markers
     for (var i = 0; i < mapLocations.length; i++) {
@@ -591,6 +408,7 @@
         '<div class="map-popup-dates">' + escapeHtml(loc.dates) + '</div>' +
         '<div class="map-popup-description">' + escapeHtml(loc.description) + '</div>';
 
+      if (loc.id === 'songgwang-sa') popupContent += '<p><a href="https://www.openstreetmap.org/way/223224868">Temple location on OpenStreetMap</a></p>';
       marker.bindPopup(popupContent, { maxWidth: 280 });
       mapMarkers[loc.id] = marker;
     }
@@ -622,9 +440,12 @@
   }
 
   function panToLocation(locationId) {
+    var loc = mapLocations.find(function (place) { return place.id === locationId; });
+    if (loc) document.getElementById('map-status').textContent = loc.name + '. ' + loc.description;
     var marker = mapMarkers[locationId];
     if (!marker || !map) return;
-    map.setView(marker.getLatLng(), 10, { animate: true });
+    map.setView(marker.getLatLng(), 10, { animate: !reducedMotion.matches });
+    document.getElementById('place-select').value = locationId;
     marker.openPopup();
   }
 
@@ -635,6 +456,23 @@
   function initDashboard() {
     renderTimeline();
     initMap();
+    var select = document.getElementById('place-select');
+    mapLocations.forEach(function (loc) {
+      var option = document.createElement('option'); option.value = loc.id; option.textContent = loc.name;
+      select.appendChild(option);
+    });
+    select.addEventListener('change', function () {
+      if (!select.value) {
+        if (map) { map.closePopup(); map.setView([35.5, 127.5], 7, { animate: !reducedMotion.matches }); }
+        document.getElementById('map-status').textContent = '';
+        return;
+      }
+      var loc = mapLocations.find(function (place) { return place.id === select.value; });
+      document.getElementById('map-status').textContent = loc.name + '. ' + loc.description;
+      panToLocation(loc.id);
+    });
   }
 
+  // Run only after all initialization state has been assigned.
+  followHash();
 })();
