@@ -316,7 +316,7 @@ nav.site-nav a.active {
   aspect-ratio: 16 / 7;
   max-block-size: min(46vh, 27rem);
   object-fit: cover;
-  object-position: center 54%;
+  object-position: center 58%;
 }
 
 .plate-caption {
