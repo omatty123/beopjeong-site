@@ -148,7 +148,7 @@
     { id: 24, date: "1963", phase: "political-awakening", thread: "political", title: "First meets Jang Junha at Sasangge offices", locationId: "seoul-jongno", summary: "First meets Jang Junha at the Sasangge offices in Jongno, Seoul.", detail: "" },
     { id: 25, date: "1963", phase: "political-awakening", thread: "political", title: "First meets Ham Seokheon", locationId: "seoul-jongno", summary: "First meets Ham Seokheon, the Quaker-influenced dissident thinker.", detail: "" },
     { id: 26, date: "1963.10", phase: "political-awakening", thread: "literary", title: 'Publishes "A Tree\'s Fury" and "Letter to Buddha"', locationId: "seoul-bongeunsa", summary: "Publishes first original works.", detail: "" },
-    { id: 27, date: "1966", phase: "political-awakening", thread: "political", title: "Anti-Vietnam War article in Daehan Bulgyo", locationId: "seoul-bongeunsa", summary: "Criticizes a Buddhist ceremony blessing the dispatch of South Korean soldiers to Vietnam.", detail: "His critique compared the ceremony’s slogans with those used by the Japanese empire." },
+    { id: 27, date: "1966", phase: "political-awakening", thread: "political", title: "Anti-Vietnam War essay: \"History, Do Not Become Mere Repetition\" (역사여 되풀이 되지 마라)", locationId: "seoul-bongeunsa", summary: "Criticizes a Buddhist ceremony blessing South Korean troop dispatches to Vietnam in Daehan Bulgyo (July 10, 1966).", detail: "Argued that killing is evil no matter the pretext, and that religious leaders cheering war commit a still greater evil; faced KCIA pressure and threats to his monastic registration." },
     { id: 28, date: "1967", phase: "political-awakening", thread: "literary", title: "Editor-in-chief at Dongguk Translation Bureau", locationId: "seoul-bongeunsa", summary: "Becomes head of the compilation department at Dongguk Translation Bureau.", detail: "" },
 
     // DIRECT ACTIVISM (1971-1975)
@@ -156,8 +156,8 @@
     { id: 30, date: "1972", phase: "direct-activism", thread: "political", title: "Joins editorial board of Ssi'al-ui Sori", locationId: "seoul-jongno", summary: "Joins the editorial board of Ssi'al-ui Sori (Voice of the People).", detail: "" },
     { id: 31, date: "1972", phase: "direct-activism", thread: "literary", title: "Co-compiles Uri Mal Bulgyo Seongjeon", locationId: "seoul-bongeunsa", summary: "Co-compiles Korean-Language Buddhist Scripture.", detail: "" },
     { id: 32, date: "1973", phase: "direct-activism", thread: "literary", title: "Publishes Yeonghon-ui Moeum (Gathering of Souls)", locationId: "seoul-bongeunsa", summary: "Publishes first essay collection.", detail: "" },
-    { id: 33, date: "1974.1", phase: "direct-activism", thread: "political", title: "Surveillance poem: four KCIA agents shadow him", locationId: "seoul-bongeunsa", summary: "Publishes poem describing the four KCIA agents permanently assigned to shadow him.", detail: "Describes shadows that are not shadows, the constant presence of state surveillance woven into daily life." },
-    { id: 34, date: "1974.2", phase: "direct-activism", thread: "political", title: '"Speak falsehoods with the mouth, speak truths with the eyes"', locationId: "seoul-bongeunsa", summary: 'Writes poems "Cough Cough" and "Greetings of 1974."', detail: "" },
+    { id: 33, date: "1974.1", phase: "direct-activism", thread: "political", title: "Surveillance poem: \"January 1974 — Song of a Certain Unaware Person\"", locationId: "seoul-bongeunsa", summary: "Publishes long resistance poem in Ssi'al-ui Sori describing four plainclothes KCIA agents tailing him 24 hours a day.", detail: "Inside the bus, on the street, and at my residence, shadows that are not shadows follow — four plainclothes agents permanently assigned from the agency (어느 몰지각자의 노래)." },
+    { id: 34, date: "1974.2", phase: "direct-activism", thread: "political", title: 'Resistance poems: "Cough Cough" (쿨룩 쿨룩) and "Greetings of 1974" (1974년의 인사)', locationId: "seoul-bongeunsa", summary: 'Writes satirical anti-Emergency Decree poems on being silenced under dictatorship, later published from his notebooks.', detail: "In Cough Cough (쿨룩 쿨룩, Feb 7, 1974): open your mouth to speak in a lawless world, and a martial court hands down fifteen years — so keep your mouth shut and just cough." },
     { id: 35, date: "1974.11.27", phase: "direct-activism", thread: "political", title: 'Signs "National Declaration" opposing Yusin Constitution', locationId: "seoul-jongno", summary: "The only monk from the Buddhist world to sign.", detail: "" },
     { id: 36, date: "1974.12", phase: "direct-activism", thread: "political", title: "Visits Jang Junha in hospital", locationId: "seoul-jongno", summary: "Receives signature forms for the Second One Million Signature Campaign.", detail: "" },
     { id: 37, date: "1975.4.9", phase: "direct-activism", thread: "political", title: "Inhyeokdang executions", locationId: "seoul-jongno", summary: "Eight defendants sentenced to death and executed the following morning.", detail: '"They killed innocent people. Or rather, we felt responsible, as if we had killed them."' },
@@ -194,191 +194,713 @@
   // Source records distinguish supporting context from unverified exact details.
   var timelineEvidence = {
   "1": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=30",
-    "label": "Pure and Fragrant, p. 6",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=30",
+        "label": "Pure and Fragrant, p. 6"
+      }
+    ],
     "note": ""
   },
   "2": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=30",
-    "label": "Pure and Fragrant, p. 6",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=30",
+        "label": "Pure and Fragrant, p. 6"
+      }
+    ],
     "note": ""
   },
   "3": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=31",
-    "label": "Pure and Fragrant, p. 7",
-    "note": "Confirms education in Mokpo, but not the exact school-entry year or institution stated here."
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=31",
+        "label": "Pure and Fragrant, p. 7"
+      }
+    ],
+    "note": "Yeo (2025, JBS 17:1) cites Park Kwangsun's memoir confirming Mokpo Commercial School entry in 1947."
   },
   "4": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=31",
-    "label": "Pure and Fragrant, p. 7",
-    "note": "Confirms education in Mokpo, but not the exact school-entry year or institution stated here."
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=31",
+        "label": "Pure and Fragrant, p. 7"
+      }
+    ],
+    "note": "Entered junior college in Mokpo (later Chonnam National University) in 1951; documented in Yeo (2025) via Park Kwangsun."
+  },
+  "5": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 182"
+      }
+    ],
+    "note": "Confirmed in Beopjeong's Oct 7, 1957 letter to cousin Park Seongjik asking him to read his pre-ordination story 'Autumn' (가을); collected in Ma'eum-haneun Au-ya (2011, p. 83)."
   },
   "6": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=32",
-    "label": "Pure and Fragrant, p. 8",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=32",
+        "label": "Pure and Fragrant, p. 8"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      }
+    ],
     "note": ""
   },
   "7": {
-    "url": "http://beopjeong.clean94.or.kr/content/page12",
-    "label": "Foundation chronology",
-    "note": "See also Pure and Fragrant, pp. 8–10, for the broader training sequence."
+    "sources": [
+      {
+        "url": "http://beopjeong.clean94.or.kr/content/page12",
+        "label": "Clean & Fragrant chronology"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=32",
+        "label": "Pure and Fragrant, pp. 8–10"
+      }
+    ],
+    "note": "The foundation chronology lists the Mirae-sa postulant period on Feb 15, 1956 and novice precepts on July 15, 1956."
   },
   "8": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=33",
-    "label": "Pure and Fragrant, p. 9",
-    "note": "Confirms training at Ssanggye-sa after a year of initiation; the June 1956 date is not established here."
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=33",
+        "label": "Pure and Fragrant, p. 9"
+      }
+    ],
+    "note": "Letter dated June 17, 1956 records the move to Ssanggye-sa's Dahpjeon retreat with Hyobong."
   },
   "9": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=33",
-    "label": "Pure and Fragrant, p. 9",
-    "note": "Explains the dharma name, but does not support first use in September 1956."
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 178"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=33",
+        "label": "Pure and Fragrant, p. 9"
+      }
+    ],
+    "note": "First appears at the end of his Sept 6, 1956 letter to Park Seongjik (Ma'eum-haneun Au-ya, p. 48)."
   },
   "10": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=34",
-    "label": "Pure and Fragrant, p. 10",
-    "note": ""
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=34",
+        "label": "Pure and Fragrant, p. 10"
+      }
+    ],
+    "note": "Letter dated July 26, 1957 records his arrival at Haein-sa."
+  },
+  "11": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      }
+    ],
+    "note": "Documented in his Sept 27, 1957 letter from Haein-sa in Ma'eum-haneun Au-ya."
   },
   "12": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=34",
-    "label": "Pure and Fragrant, p. 10",
-    "note": "The encounter is documented; its precise year is not supplied."
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=34",
+        "label": "Pure and Fragrant, p. 10"
+      }
+    ],
+    "note": "The hwadu encounter is documented in Pure and Fragrant (pp. 10–11); its exact year is approximate."
+  },
+  "13": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 183"
+      }
+    ],
+    "note": "Letter of June 4, 1958 from Haein-sa (Park Seongjik 2011: 90–92): '문학을 통해 새로운 자아를 발견하고 삶의 보람을 느낄 수 있으니까요.'"
+  },
+  "14": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 184"
+      }
+    ],
+    "note": "Letter of Sept 19, 1958 (Park Seongjik 2011: 112–116): '베토벤! 나의 젊은 스승이여!'"
+  },
+  "15": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 188"
+      }
+    ],
+    "note": "Letter of July 12, 1959 from Haein-sa notes Prof. Hwang Seondeok (SNU Law) had been sending Sasangge since summer 1958 (Park Seongjik 2011: 148)."
   },
   "16": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=35",
-    "label": "Pure and Fragrant, pp. 11–12",
-    "note": "The experience is documented, but the 1959 event year remains unverified. The original essay appeared in 1972."
+    "sources": [
+      {
+        "url": "https://newslibrary.naver.com/viewer/index.naver?publishDate=1972-08-02&officeId=00020&pageNo=1",
+        "label": "Dong-a Ilbo scan (Aug 2, 1972)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=35",
+        "label": "Pure and Fragrant, pp. 11–12"
+      }
+    ],
+    "note": "First published in Beopjeong's essay 'The Book I Read That Summer' (그 여름에 읽은 책), Dong-a Ilbo, Aug 2, 1972. The exact Haein-sa summer year (~1959) is approximate."
+  },
+  "17": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 188"
+      },
+      {
+        "url": "https://www.beopbo.com/news/articleView.html?idxno=102788",
+        "label": "Beopbo Sinmun (Beopjeong & Ham Seokheon)"
+      }
+    ],
+    "note": "July 12, 1959 letter from Haein-sa recounts reading Ham Seokheon in Sasangge with deep impression (Park Seongjik 2011: 148)."
+  },
+  "18": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      },
+      {
+        "url": "http://www.ibulgyo.com/news/articleView.html?idxno=208242",
+        "label": "Bulgyo Sinmun (2020)"
+      }
+    ],
+    "note": "Beopjeong recalled encountering the moving world through newspapers and radio at Tongdo-sa in Saedeuri Tteonagan Supeun Jeokmakhada (p. 256)."
+  },
+  "19": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 190"
+      }
+    ],
+    "note": "Letter of Dec 21, 1960 from Tongdo-sa (Park Seongjik 2011: 172–175): '나는 초월적인 수도승이 아닌 자연인이며, 진리를 찾는 철학자가 되고자 합니다.'"
   },
   "20": {
-    "url": "http://beopjeong.clean94.or.kr/content/page12",
-    "label": "Foundation chronology",
-    "note": ""
+    "sources": [
+      {
+        "url": "http://beopjeong.clean94.or.kr/content/page12",
+        "label": "Clean & Fragrant chronology"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 191"
+      }
+    ],
+    "note": "Confirmed by Oct 20, 1960 and June 15, 1961 letters and the foundation chronology."
   },
-  "28": {
-    "url": "http://beopjeong.clean94.or.kr/content/page12",
-    "label": "Foundation chronology",
-    "note": ""
+  "21": {
+    "sources": [
+      {
+        "url": "https://www.beopbo.com/news/articleView.html?idxno=29273",
+        "label": "Beopbo Sinmun (Seonga Gwigam)"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 191"
+      }
+    ],
+    "note": "Modern Korean rendering of Seosan Hyujeong's Seonga Gwigam, completed after returning to Haein-sa."
+  },
+  "22": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      }
+    ],
+    "note": "July 19, 1963 letter from his Haein-sa room Sososanbang (笑笑山房), origin of his pen name Sososanin (笑笑山人)."
+  },
+  "23": {
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1"
+      }
+    ],
+    "note": "Letter of Jan 14, 1964 records leaving Haein-sa for good and relocating to Seoul."
+  },
+  "24": {
+    "sources": [
+      {
+        "url": "https://archives.kdemo.or.kr/contents/view/29",
+        "label": "Korea Democracy Foundation Archives"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1"
+      }
+    ],
+    "note": "Met Jang Junha at the Sasangge editorial offices in Jongno, Seoul; documented in Clean & Fragrant recollections and KDF archives."
+  },
+  "25": {
+    "sources": [
+      {
+        "url": "https://www.beopbo.com/news/articleView.html?idxno=102788",
+        "label": "Beopbo Sinmun (Beopjeong & Ham Seokheon)"
+      },
+      {
+        "url": "https://archives.kdemo.or.kr/contents/view/29",
+        "label": "Korea Democracy Foundation Archives"
+      }
+    ],
+    "note": "Beopbo Sinmun and KDF archives trace his introduction to Ham Seokheon via Sasangge and Hyobong's Pyongyang Higher Normal School connection (1963–1964)."
   },
   "26": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=38",
-    "label": "Pure and Fragrant, pp. 14–15",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=38",
+        "label": "Pure and Fragrant, pp. 14–15"
+      }
+    ],
     "note": "October 1963 dates the first poem; the following essay is discussed on p. 15."
   },
   "27": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=39",
-    "label": "Pure and Fragrant, p. 15",
+    "sources": [
+      {
+        "url": "http://www.ibulgyo.com/news/articleView.html?idxno=208242",
+        "label": "Bulgyo Sinmun (quotes '역사여 되풀이 되지 마라')"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=39",
+        "label": "Pure and Fragrant, p. 15"
+      }
+    ],
+    "note": "Published July 10, 1966 in Daehan Bulgyo under the title 'History, Do Not Become Mere Repetition' (역사여 되풀이 되지 마라)."
+  },
+  "28": {
+    "sources": [
+      {
+        "url": "http://beopjeong.clean94.or.kr/content/page12",
+        "label": "Clean & Fragrant chronology"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 191"
+      }
+    ],
     "note": ""
+  },
+  "29": {
+    "sources": [
+      {
+        "url": "https://archives.kdemo.or.kr/contents/view/29",
+        "label": "Korea Democracy Foundation Archives (NCPD & Beopjeong)"
+      },
+      {
+        "url": "https://encykorea.aks.ac.kr/Article/E0068054",
+        "label": "Encyclopedia of Korean Culture (AKS)"
+      }
+    ],
+    "note": "Co-founded Apr 19, 1971 with Ham Seokheon, Jang Junha, Kim Chaejun, Yi Pyeongnim, and Cheon Gwanu."
   },
   "30": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=52",
-    "label": "Pure and Fragrant, p. 28",
-    "note": "Confirms editorial-board participation, but does not establish the 1972 joining date."
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1 (16 Ssi'al-ui Sori pieces)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=52",
+        "label": "Pure and Fragrant, p. 28"
+      }
+    ],
+    "note": "Yeo (2021) analyzes all 16 essays, forum pieces, and resistance poems Beopjeong contributed to Ssi'al-ui Sori."
+  },
+  "31": {
+    "sources": [
+      {
+        "url": "http://www.ibulgyo.com/news/articleView.html?idxno=67603",
+        "label": "Bulgyo Sinmun (Uri Mal Bulgyo Seongjeon)"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164",
+        "label": "Yeo Taedong (2025), JBS 17:1, p. 191"
+      }
+    ],
+    "note": "Co-compiled with Seo Gyeongsu and colleagues in 1972 to render Buddhist scriptures into modern Korean."
   },
   "32": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": "The collection chronology gives 1973. The foundation’s web chronology instead lists 1972; a first-edition review in Geumgang Sinmun also gives January 1, 1973."
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
+    "note": "Pure and Fragrant and first-edition reviews give January 1, 1973; the foundation chronology lists 1972."
+  },
+  "33": {
+    "sources": [
+      {
+        "url": "http://www.ibulgyo.com/news/articleView.html?idxno=207645",
+        "label": "Bulgyo Sinmun (quotes poem '어느 몰지각자의 노래')"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1"
+      }
+    ],
+    "note": "Long resistance poem 'January 1974: Song of a Certain Unaware Person' (1974년 1월 - 어떤 몰지각자의 노래) in Ssi'al-ui Sori: '내 곁에는 노상 그림자 아닌 그림자가 따른다 / 기관에서 고정 배치된 네 개의 사복...'"
+  },
+  "34": {
+    "sources": [
+      {
+        "url": "https://www.hani.co.kr/arti/culture/book/1184691.html",
+        "label": "Hankyoreh (quotes poem '쿨룩 쿨룩')"
+      },
+      {
+        "url": "http://www.ibulgyo.com/news/articleView.html?idxno=207645",
+        "label": "Bulgyo Sinmun (quotes '1974년의 인사')"
+      }
+    ],
+    "note": "Written Feb 7 and Feb 10, 1974; 'Cough Cough' (쿨룩 쿨룩) and 'Greetings of 1974' (1974년의 인사) appeared posthumously in his notebooks (간다, 봐라)."
+  },
+  "35": {
+    "sources": [
+      {
+        "url": "https://dict.kdemo.or.kr/entry/177/",
+        "label": "Korea Democracy Foundation Dictionary (민주회복국민회의)"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1"
+      }
+    ],
+    "note": "Signed Nov 27, 1974 alongside 70 civic, religious, and literary figures opposing the Yusin Constitution."
+  },
+  "36": {
+    "sources": [
+      {
+        "url": "https://archives.kdemo.or.kr/contents/view/29",
+        "label": "Korea Democracy Foundation Archives"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1"
+      }
+    ],
+    "note": "Hospital visit and Second One Million Signature Campaign documented in Yeo (2025b) citing Ko Sangman (2012: 261–262); see also KDF archives on Beopjeong and Jang Junha."
   },
   "37": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=40",
-    "label": "Pure and Fragrant, p. 16",
-    "note": "Confirms the incident and its impact on Beopjeong; the precise execution date and quoted wording need a separate source."
+    "sources": [
+      {
+        "url": "https://www.hani.co.kr/arti/culture/book/1184691.html",
+        "label": "Hankyoreh (2025)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=40",
+        "label": "Pure and Fragrant, p. 16"
+      }
+    ],
+    "note": "Beopjeong reflected on the Apr 9, 1975 executions in Beorigo Tteonagi (1993, pp. 264–265)."
   },
   "38": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=52",
-    "label": "Pure and Fragrant, p. 28",
-    "note": "Confirms the death and censorship context; the day-specific date requires a separate source."
+    "sources": [
+      {
+        "url": "https://www.hani.co.kr/arti/culture/book/1184691.html",
+        "label": "Hankyoreh (2025)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=52",
+        "label": "Pure and Fragrant, p. 28"
+      }
+    ],
+    "note": "Jang Junha died Aug 17, 1975 under disputed circumstances; the Park regime banned public discussion."
   },
   "39": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=40",
-    "label": "Pure and Fragrant, p. 16",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=40",
+        "label": "Pure and Fragrant, p. 16"
+      },
+      {
+        "url": "https://www.bulkyo21.com/news/articleView.html?idxno=62836",
+        "label": "Bulkyo21 (Yeo Taedong seminar)"
+      },
+      {
+        "url": "https://www.hani.co.kr/arti/well/news/938958.html",
+        "label": "Hankyoreh (Bulil-am)"
+      }
+    ],
     "note": ""
+  },
+  "40": {
+    "sources": [
+      {
+        "url": "https://www.beopbo.com/news/articleView.html?idxno=102788",
+        "label": "Beopbo Sinmun (Ham Seokheon at Bulil-am)"
+      },
+      {
+        "url": "https://www.hani.co.kr/arti/well/news/938958.html",
+        "label": "Hankyoreh (Bulil-am)"
+      }
+    ],
+    "note": "Ham Seokheon visited Bulil-am with study-group companions and shared boiled sweet potatoes with Beopjeong (accounts date the autumn visit to 1975 or 1976)."
   },
   "41": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": "Described as his first bestseller on pp. 24–25."
+    "sources": [
+      {
+        "url": "https://encykorea.aks.ac.kr/Article/E0071833",
+        "label": "Encyclopedia of Korean Culture (Musoyu)"
+      },
+      {
+        "url": "https://www.hani.co.kr/arti/culture/book/705391.html",
+        "label": "Hankyoreh (Musoyu & the 1970s)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
+    "note": "Described as his first bestseller in Pure and Fragrant, pp. 24–25."
+  },
+  "42": {
+    "sources": [
+      {
+        "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=302637",
+        "label": "Hyundae Bulgyo (Jang Junha family recollection)"
+      }
+    ],
+    "note": "Jang Junha's widow Kim Hee-suk recalled Beopjeong quietly delivering an envelope of money ahead of their eldest daughter's wedding."
   },
   "43": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=52",
-    "label": "Pure and Fragrant, p. 28",
-    "note": "The original publication is identified as August 1976 in the introduction’s notes."
+    "sources": [
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1 (Ssi'al-ui Sori)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=52",
+        "label": "Pure and Fragrant, p. 28"
+      }
+    ],
+    "note": "Published August 1976 in Ssi'al-ui Sori ('장준하 선생에게 띄우는 편지'), defying the censorship ban."
   },
   "44": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=43",
-    "label": "Pure and Fragrant, p. 19",
-    "note": "Publication year: p. 13. Dedication discussed here."
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=43",
+        "label": "Pure and Fragrant, p. 19"
+      }
+    ],
+    "note": "Publication year: p. 13. Dedication discussed on p. 19."
+  },
+  "45": {
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=NnVhYEEC4lE",
+        "label": "May 18 Memorial Foundation — 1980-05-17 lecture footage (YouTube)"
+      },
+      {
+        "url": "https://www.bulkwang.co.kr/news/articleView.html?idxno=38527",
+        "label": "Bulkwang Media (5.18 & Kim Dongsu)"
+      },
+      {
+        "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=3032774",
+        "label": "BBS interview (Kim Dongchae)"
+      }
+    ],
+    "note": "Held May 17, 1980 at Gwangju Civic Center hours before nationwide martial law expanded; emceed by Daebullyeon student leader Kim Dongsu."
+  },
+  "46": {
+    "sources": [
+      {
+        "url": "https://www3.chosun.ac.kr/bbs/chosun/80/266764/artclView.do",
+        "label": "Chosun University commemorative record"
+      },
+      {
+        "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=419293",
+        "label": "Hyundae Bulgyo (5.18 45th Anniversary)"
+      }
+    ],
+    "note": "Confirms Kim Dongsu was killed May 27, 1980 defending the South Jeolla Provincial Office."
+  },
+  "47": {
+    "sources": [
+      {
+        "url": "https://www.bulkyo21.com/news/articleView.html?idxno=62836",
+        "label": "Bulkyo21 (Yeo Taedong on Beopjeong's resistance)"
+      }
+    ],
+    "note": "Written in August 1980 ('80.8') and collected in Sanbang Handam (1983; 2010 ed., p. 21)."
   },
   "48": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": ""
-  },
-  "50": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": ""
-  },
-  "52": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": ""
-  },
-  "54": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": ""
-  },
-  "56": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": ""
-  },
-  "57": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
     "note": ""
   },
   "49": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
-    "label": "Pure and Fragrant, p. 13",
-    "note": "Confirms the publication year; the quoted sentence still needs a page-level source."
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      },
+      {
+        "url": "https://www.bulkyo21.com/news/articleView.html?idxno=62836",
+        "label": "Bulkyo21 (Yeo Taedong seminar)"
+      }
+    ],
+    "note": "Quote on historical truth appears in Mulsori Baramsori (2010 ed., pp. 378–379), cited in Yeo (2025b)."
+  },
+  "50": {
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
+    "note": ""
+  },
+  "51": {
+    "sources": [
+      {
+        "url": "https://www.beopbo.com/news/articleView.html?idxno=102788",
+        "label": "Beopbo Sinmun (Beopjeong & Ham Seokheon)"
+      },
+      {
+        "url": "https://www.e-jbs.org/archive/view_article?pid=jbs-13-1-41",
+        "label": "Yeo Taedong (2021), JBS 13:1"
+      }
+    ],
+    "note": "Beopjeong was among Ham Seokheon's last visitors before his death in 1989 and published a memorial tribute in Ssi'al-ui Sori."
+  },
+  "52": {
+    "sources": [
+      {
+        "url": "https://archives.kdemo.or.kr/contents/view/29",
+        "label": "Korea Democracy Foundation Archives (Burning House parable)"
+      },
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
+    "note": "In Beorigo Tteonagi (1993, p. 266), Beopjeong invokes the Lotus Sutra's Burning House parable: when a neighbor's house catches fire, everyone comes out to extinguish it, then returns to their own work."
   },
   "53": {
-    "url": "http://beopjeong.clean94.or.kr/content/page12",
-    "label": "Foundation chronology",
-    "note": "The March inaugural-lecture day differs across published chronologies."
+    "sources": [
+      {
+        "url": "http://beopjeong.clean94.or.kr/content/page12",
+        "label": "Clean & Fragrant chronology"
+      }
+    ],
+    "note": "The foundation chronology distinguishes founding on January 1, 1994 from the public inaugural lectures in March."
+  },
+  "54": {
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
+    "note": ""
   },
   "55": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=50",
-    "label": "Pure and Fragrant, p. 26",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=50",
+        "label": "Pure and Fragrant, p. 26"
+      }
+    ],
+    "note": ""
+  },
+  "56": {
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
+    "note": ""
+  },
+  "57": {
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=37",
+        "label": "Pure and Fragrant, p. 13"
+      }
+    ],
     "note": ""
   },
   "58": {
-    "url": "https://www.yes24.com/Product/goods/1997347",
-    "label": "Publisher/catalog record",
+    "sources": [
+      {
+        "url": "https://www.yes24.com/Product/goods/1997347",
+        "label": "YES24 publisher catalog record"
+      }
+    ],
     "note": ""
   },
   "59": {
-    "url": "http://beopjeong.clean94.or.kr/content/page12",
-    "label": "Foundation chronology",
-    "note": "Confirms death on March 11, 2010 at Gilsang-sa. The exact bestseller count requires a separate source."
+    "sources": [
+      {
+        "url": "http://beopjeong.clean94.or.kr/content/page12",
+        "label": "Clean & Fragrant chronology"
+      },
+      {
+        "url": "https://www.koreajoongangdaily.com/korea/venerable-beopjeongs-body-sent-to-suncheon/10204141",
+        "label": "Korea JoongAng Daily (Mar 12, 2010)"
+      }
+    ],
+    "note": "Confirms his death on March 11, 2010 at Gilsang-sa and simple cremation per his will."
   },
   "60": {
-    "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943",
-    "label": "Pure and Fragrant — title and copyright pages",
+    "sources": [
+      {
+        "url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943",
+        "label": "Pure and Fragrant — official free PDF (Jogye Order)"
+      }
+    ],
     "note": ""
   },
   "61": {
-    "url": "https://clean94.or.kr/data/file/letter/3731872275_wfkA1VQ7_5da7996b459c1f8f35184c66578a9bf39140cfd6.pdf",
-    "label": "Organizer’s October 2025 newsletter",
-    "note": "Program documents the announced event, rather than a transcript of the presentations."
-  },
-  "46": {
-    "url": "https://www3.chosun.ac.kr/bbs/chosun/80/266764/artclView.do",
-    "label": "Chosun University — commemorative record",
-    "note": "Confirms death on May 27, 1980 while defending the Provincial Office."
+    "sources": [
+      {
+        "url": "https://clean94.or.kr/data/file/letter/3731872275_wfkA1VQ7_5da7996b459c1f8f35184c66578a9bf39140cfd6.pdf",
+        "label": "Clean & Fragrant Oct 2025 seminar newsletter (PDF)"
+      },
+      {
+        "url": "https://www.bulkyo21.com/news/articleView.html?idxno=62836",
+        "label": "Bulkyo21 seminar report"
+      }
+    ],
+    "note": "Held October 19, 2025 at Gilsang-sa with presentations by Ven. Ingyeong and Yeo Taedong."
   }
 };
+
+  var locationSources = {"seondu-ri": {"url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=30", "label": "Pure and Fragrant, p. 6"}, "mokpo": {"url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164", "label": "Yeo Taedong (2025), JBS 17:1"}, "mirae-sa": {"url": "http://beopjeong.clean94.or.kr/content/page12", "label": "Clean & Fragrant chronology"}, "ssanggye-sa": {"url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164", "label": "Yeo Taedong (2025), JBS 17:1"}, "haein-sa": {"url": "https://newslibrary.naver.com/viewer/index.naver?publishDate=1972-08-02&officeId=00020&pageNo=1", "label": "Dong-a Ilbo (Aug 2, 1972)"}, "tongdo-sa": {"url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164", "label": "Yeo Taedong (2025), JBS 17:1"}, "seoul-jongno": {"url": "https://archives.kdemo.or.kr/contents/view/29", "label": "Korea Democracy Foundation Archives"}, "seoul-bongeunsa": {"url": "http://www.ibulgyo.com/news/articleView.html?idxno=207645", "label": "Bulgyo Sinmun (1974 poems)"}, "songgwang-sa": {"url": "https://www.openstreetmap.org/way/223224868", "label": "Songgwang-sa on OpenStreetMap"}, "gwangju": {"url": "https://www.youtube.com/watch?v=NnVhYEEC4lE", "label": "May 18 Foundation — 1980-05-17 video"}, "gilsangsa": {"url": "https://www.buddhism.or.kr/board/file_down.php?baidx=290943#page=50", "label": "Pure and Fragrant, p. 26"}, "gyeongju": {"url": "https://www.e-jbs.org/archive/view_article?pid=jbs-17-1-164", "label": "Yeo Taedong (2025), JBS 17:1"}};
 
   var mapLocations = [
     { id: "seondu-ri", name: "Seondu-ri, Haenam", coords: [34.59, 126.31], description: "Birthplace. 'Land's end' (ttang kkeut). Where the Uldolmok channel races past Jindo Island.", dates: "1932-1947", thread: "spiritual" },
@@ -406,13 +928,19 @@
 
   // Thread color map (matches CSS custom properties)
   var threadColors = {
-    political: '#8B3A3A',
-    spiritual: '#4A5D4A',
-    literary: '#5C4033'
+    political: '#8b3a3a',
+    spiritual: '#1f3b2e',
+    literary: '#6b5340'
+  };
+
+  var threadLabels = {
+    political: 'Political / Resistance',
+    spiritual: 'Spiritual / Monastic',
+    literary: 'Literary / Publication'
   };
 
   // ========================================
-  // VIEW TOGGLE
+  // VIEW TOGGLE (BIO / LIFE IS DEFAULT LANDING)
   // ========================================
 
   var articleView = document.getElementById('article-view');
@@ -422,6 +950,7 @@
   var dashboardInitialized = false;
   var map = null;
   var mapMarkers = {};
+  var activeThread = 'all';
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function switchView(viewId) {
@@ -444,17 +973,32 @@
   function followHash() {
     var id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { id = ''; }
-    // Dynamic event and phase anchors are built before looking up their targets.
-    var inDashboard = /^(dashboard|dashboard-view|timeline|life-map|event-\d+|phase-[a-z-]+)$/.test(id);
-    if (id === 'main-content') inDashboard = !dashboardView.classList.contains('view-hidden');
-    switchView(inDashboard ? 'dashboard-view' : 'article-view');
-    if (!id) return;
+    var inArticle = /^(essay|article|article-view|section-\d+|heading-[\d-]+|notes|fn[\da-z]+|fnref[\da-z]+)$/.test(id);
+    if (id === 'main-content') inArticle = !articleView.classList.contains('view-hidden');
+    switchView(inArticle ? 'article-view' : 'dashboard-view');
+    if (!id || id === 'life' || id === 'essay' || id === 'article') {
+      window.scrollTo(0, 0);
+      return;
+    }
     var target = document.getElementById(id);
     if (target) requestAnimationFrame(function () {
       target.scrollIntoView({ behavior: 'instant', block: 'start' });
     });
   }
   window.addEventListener('hashchange', followHash);
+
+  document.querySelectorAll('[data-view-jump]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var targetView = link.getAttribute('data-view-jump');
+      if (targetView === 'article-view' && location.hash === '#essay') {
+        switchView('article-view');
+        window.scrollTo(0, 0);
+      } else if (targetView === 'dashboard-view' && (location.hash === '#life' || !location.hash)) {
+        switchView('dashboard-view');
+        window.scrollTo(0, 0);
+      }
+    });
+  });
 
   // ========================================
   // TIMELINE RENDERING
@@ -465,55 +1009,64 @@
     if (!container) return;
 
     var html = '';
+    var shownCount = 0;
 
     for (var p = 0; p < phases.length; p++) {
       var phase = phases[p];
       var phaseEvents = [];
       for (var e = 0; e < timelineEvents.length; e++) {
-        if (timelineEvents[e].phase === phase.id) {
-          phaseEvents.push(timelineEvents[e]);
+        var item = timelineEvents[e];
+        if (item.phase === phase.id && (activeThread === 'all' || item.thread === activeThread)) {
+          phaseEvents.push(item);
         }
       }
       if (phaseEvents.length === 0) continue;
+      shownCount += phaseEvents.length;
 
       html += '<div class="timeline-phase" id="phase-' + phase.id + '">';
-      html += '<h2 class="timeline-phase-header">' + phase.label + ' <span class="phase-dates">' + phase.dates + '</span></h2>';
+      html += '<h2 class="timeline-phase-header"><span>' + phase.label + '</span><span class="phase-dates">' + phase.dates + '</span></h2>';
 
       for (var j = 0; j < phaseEvents.length; j++) {
         var ev = phaseEvents[j];
         var evidence = timelineEvidence[ev.id];
-        var hasDetail = true;
         var hasLocation = ev.locationId && ev.locationId.length > 0;
 
         html += '<div class="timeline-event thread-' + ev.thread + '" id="event-' + ev.id + '" data-id="' + ev.id + '"';
         if (hasLocation) html += ' data-location="' + ev.locationId + '"';
         html += '>';
 
+        html += '<div class="timeline-event-top">';
         html += '<div class="timeline-event-date">' + escapeHtml(ev.date) + '</div>';
-        html += '<h3 class="timeline-event-title"><button type="button" class="timeline-event-button" aria-expanded="false"' + (hasDetail ? ' aria-controls="event-detail-' + ev.id + '"' : '') + '>' + escapeHtml(ev.title) + '</button></h3>';
-        html += '<span class="sr-only">' + escapeHtml(ev.thread) + '</span>';
+        html += '<div class="timeline-event-tag">' + escapeHtml(threadLabels[ev.thread] || ev.thread) + '</div>';
+        html += '</div>';
+
+        html += '<h3 class="timeline-event-title"><button type="button" class="timeline-event-button" aria-expanded="false" aria-controls="event-detail-' + ev.id + '">' + escapeHtml(ev.title) + '</button></h3>';
         html += '<div class="timeline-event-summary">' + escapeHtml(ev.summary) + '</div>';
 
-        if (hasDetail) {
-          html += '<div class="timeline-event-detail" id="event-detail-' + ev.id + '">';
-          if (ev.detail) html += '<p>' + escapeHtml(ev.detail) + '</p>';
-          if (evidence) {
-            html += '<p>Source: <a href="' + escapeHtml(evidence.url) + '">' + escapeHtml(evidence.label) + '</a>.</p>';
-            if (evidence.note) html += '<p>' + escapeHtml(evidence.note) + '</p>';
-          } else {
-            html += '<p>The source and exact date for this entry have not yet been verified.</p>';
-          }
-          html += '</div>';
+        html += '<div class="timeline-event-detail" id="event-detail-' + ev.id + '">';
+        if (ev.detail) html += '<p>' + escapeHtml(ev.detail) + '</p>';
+        if (evidence && evidence.note) html += '<p>' + escapeHtml(evidence.note) + '</p>';
+        if (evidence && evidence.sources && evidence.sources.length) {
+          html += '<p class="detail-sources">Sources: ' + evidence.sources.map(function (s) {
+            return '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(s.label) + '</a>';
+          }).join(' · ') + '</p>';
         }
+        html += '</div>';
 
+        html += '<div class="timeline-event-foot">';
         if (hasLocation) {
           var locName = getLocationName(ev.locationId);
           if (locName) {
-            html += '<div class="timeline-event-location">' + escapeHtml(locName) + '</div>';
+            html += '<span class="timeline-event-location">' + escapeHtml(locName) + '</span>';
           }
         }
-
+        if (evidence && evidence.sources && evidence.sources.length) {
+          html += '<span class="timeline-inline-sources">' + evidence.sources.map(function (s) {
+            return '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(s.label) + '</a>';
+          }).join(' · ') + '</span>';
+        }
         html += '<a class="event-permalink" href="#event-' + ev.id + '" aria-label="Link to ' + escapeHtml(ev.date + ': ' + ev.title).replace(/"/g, '&quot;') + '">Link</a>';
+        html += '</div>';
         html += '</div>';
       }
 
@@ -522,15 +1075,20 @@
 
     container.innerHTML = html;
 
+    var countEl = document.getElementById('timeline-count');
+    if (countEl) {
+      countEl.textContent = activeThread === 'all'
+        ? shownCount + ' events · 12 mapped places'
+        : shownCount + ' of ' + timelineEvents.length + ' events';
+    }
+
     // Attach event handlers
     var events = container.querySelectorAll('.timeline-event');
     for (var k = 0; k < events.length; k++) {
       (function (el) {
         el.addEventListener('click', function (e) {
           if (e.target.closest('a')) return;
-          // Toggle expand
           var wasExpanded = el.classList.contains('expanded');
-          // Collapse all
           var all = container.querySelectorAll('.timeline-event.expanded');
           for (var m = 0; m < all.length; m++) {
             all[m].classList.remove('expanded');
@@ -541,13 +1099,22 @@
             el.querySelector('button').setAttribute('aria-expanded', 'true');
           }
 
-          // Sync map
           var locId = el.getAttribute('data-location');
           if (locId) {
             panToLocation(locId);
           }
         });
       })(events[k]);
+    }
+
+    // Sync marker opacity with active thread
+    if (map) {
+      mapLocations.forEach(function (loc) {
+        var m = mapMarkers[loc.id];
+        if (!m) return;
+        var match = activeThread === 'all' || loc.thread === activeThread;
+        m.setStyle({ fillOpacity: match ? 0.92 : 0.25, opacity: match ? 1 : 0.35 });
+      });
     }
   }
 
@@ -578,12 +1145,17 @@
       scrollWheelZoom: false
     }).setView([35.5, 127.5], 7);
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
-      subdomains: 'abcd',
-      maxZoom: 19
+    // Keyless Esri World Light Gray Canvas + Reference labels (avoids CARTO API key watermark)
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ',
+      maxZoom: 13
     }).on('tileerror', function () {
       document.getElementById('map-status').textContent = 'Some map tiles could not load. Place descriptions and the timeline remain available.';
+    }).addTo(map);
+
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 13,
+      pane: 'overlayPane'
     }).addTo(map);
 
     L.control.scale({ imperial: false }).addTo(map);
@@ -591,23 +1163,24 @@
     // Add markers
     for (var i = 0; i < mapLocations.length; i++) {
       var loc = mapLocations[i];
-      var color = threadColors[loc.thread] || '#6B6560';
+      var color = threadColors[loc.thread] || '#636a66';
 
       var marker = L.circleMarker(loc.coords, {
         radius: 7,
         fillColor: color,
-        color: '#FAF8F3',
+        color: '#ffffff',
         weight: 2,
         opacity: 1,
-        fillOpacity: 0.9
+        fillOpacity: 0.92
       }).addTo(map);
 
       var popupContent = '<div class="map-popup-title">' + escapeHtml(loc.name) + '</div>' +
         '<div class="map-popup-dates">' + escapeHtml(loc.dates) + '</div>' +
         '<div class="map-popup-description">' + escapeHtml(loc.description) + '</div>';
 
-      if (loc.id === 'songgwang-sa') popupContent += '<p><a href="https://www.openstreetmap.org/way/223224868">Temple location on OpenStreetMap</a></p>';
-      marker.bindPopup(popupContent, { maxWidth: 280 });
+      var lsrc = locationSources[loc.id];
+      if (lsrc) popupContent += '<p class="map-popup-source"><a href="' + escapeHtml(lsrc.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(lsrc.label) + ' →</a></p>';
+      marker.bindPopup(popupContent, { maxWidth: 260, autoPanPaddingTopLeft: [48, 20] });
       mapMarkers[loc.id] = marker;
     }
 
@@ -642,7 +1215,7 @@
     if (loc) document.getElementById('map-status').textContent = loc.name + '. ' + loc.description;
     var marker = mapMarkers[locationId];
     if (!marker || !map) return;
-    map.setView(marker.getLatLng(), 10, { animate: !reducedMotion.matches });
+    map.setView(marker.getLatLng(), 8, { animate: !reducedMotion.matches });
     document.getElementById('place-select').value = locationId;
     marker.openPopup();
   }
@@ -654,6 +1227,18 @@
   function initDashboard() {
     renderTimeline();
     initMap();
+
+    var threadBtns = document.querySelectorAll('.thread-btn');
+    threadBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeThread = btn.getAttribute('data-thread') || 'all';
+        threadBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        renderTimeline();
+      });
+    });
+
     var select = document.getElementById('place-select');
     mapLocations.forEach(function (loc) {
       var option = document.createElement('option'); option.value = loc.id; option.textContent = loc.name;

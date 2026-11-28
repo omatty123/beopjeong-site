@@ -2,82 +2,161 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Entry into the Realm of the Beopjeong: The Hwaeom-gyeong as Narrative Architecture in the Prose Essays of Korean Buddhist Master Beopjeong. A scholarly article by Matty Wegehaupt, Lawrence University.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Beopjeong (법정, 1932–2010) — Life, Map, and Scholarship</title>
+  <meta name="description" content="Biographical chronology, interactive Korea map, and scholarly essay on Korean Buddhist monk and essayist Beopjeong Seunim (법정 스님, 1932–2010), by Matty Wegehaupt.">
   <link rel="canonical" href="https://omatty123.github.io/beopjeong-site/">
-  <meta property="og:url" content="https://omatty123.github.io/beopjeong-site/">
   <meta name="author" content="Matty Wegehaupt">
-  <meta name="keywords" content="Beopjeong, Hwaeom-gyeong, Avatamsaka Sutra, Gandavyuha, Korean Buddhism, supil, Korean literary essay, seonjisik, narrative architecture">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Entry into the Realm of the Beopjeong">
-  <meta property="og:description" content="The Hwaeom-gyeong as Narrative Architecture in the Prose Essays of Korean Buddhist Master Beopjeong">
-  <meta property="og:type" content="article">
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Beopjeong (법정, 1932–2010) — Life, Map, and Scholarship">
+  <meta property="og:description" content="Interactive 61-event chronology, Korea map, and scholarly essay on Korean Buddhist Master Beopjeong.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://omatty123.github.io/beopjeong-site/">
+  <meta property="og:image" content="https://omatty123.github.io/beopjeong-site/images/gilsangsa.jpg">
   <meta property="og:locale" content="en_US">
-  <meta property="article:author" content="Matty Wegehaupt">
-  <meta property="article:section" content="Korean Studies">
-  <meta property="article:tag" content="Beopjeong">
-  <meta property="article:tag" content="Korean Buddhism">
-  <meta property="article:tag" content="Hwaeom-gyeong">
-  <meta property="article:tag" content="Avatamsaka Sutra">
-  <meta property="article:tag" content="Gandavyuha">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Entry into the Realm of the Beopjeong">
-  <meta name="twitter:description" content="The Hwaeom-gyeong as Narrative Architecture in the Prose Essays of Korean Buddhist Master Beopjeong">
+  <meta name="twitter:title" content="Beopjeong (법정, 1932–2010) — Life, Map, and Scholarship">
+  <meta name="twitter:description" content="Interactive 61-event chronology, Korea map, and scholarly essay on Korean Buddhist Master Beopjeong.">
+  <meta name="twitter:image" content="https://omatty123.github.io/beopjeong-site/images/gilsangsa.jpg">
 
-  <title>Entry into the Realm of the Beopjeong | Matty Wegehaupt</title>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<noscript><style>.view-hidden { display: block; }</style></noscript>
+<noscript><style>.view-hidden { display: block !important; }</style></noscript>
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="progress-bar" aria-hidden="true" style="display:none"></div>
 
-<div class="progress-bar" aria-hidden="true"></div>
-
-<nav class="site-nav" aria-label="View navigation">
-  <ul>
-    <li><a href="#article" aria-current="page" class="nav-tab active" data-view="article-view">Article</a></li>
-    <li><a href="#dashboard" class="nav-tab" data-view="dashboard-view">Life &amp; Work</a></li>
-  </ul>
-</nav>
+<header class="site-header">
+  <div class="wrap masthead">
+    <div class="brand-group">
+      <a class="hub-back" href="https://beopjeonghak.vercel.app/">← Beopjeonghak</a>
+      <a class="site-brand" href="#life" data-view-jump="dashboard-view">Beopjeong <span class="ko" lang="ko">법정</span></a>
+    </div>
+    <nav class="site-nav" aria-label="Primary views">
+      <ul>
+        <li><a href="#life" aria-current="page" class="nav-tab active" data-view="dashboard-view">Life &amp; Map</a></li>
+        <li><a href="#essay" class="nav-tab" data-view="article-view">Scholarly Essay</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
 <main id="main-content" tabindex="-1">
-<div id="article-view">
-<article id="article" lang="en">
+  <!-- DEFAULT LANDING VIEW: BIOGRAPHY, TIMELINE & KOREA MAP -->
+  <div id="dashboard-view" class="wrap">
+    <section class="life-opening" id="life" tabindex="-1" aria-labelledby="life-heading">
+      <figure class="life-hero-plate">
+        <div class="life-hero-frame">
+          <img
+            src="images/gilsangsa.jpg"
+            alt="Gilsang-sa Temple in Seongbuk-dong, Seoul, founded by Beopjeong in 1997"
+            width="1600"
+            height="1066"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </div>
+        <figcaption class="plate-caption">Gilsang-sa Temple (<span lang="ko">길상사</span>), Seoul, founded by Beopjeong in 1997. Photo: S h y numis (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</figcaption>
+      </figure>
+
+      <div class="life-intro-band">
+        <div class="life-title-col">
+          <h1 id="life-heading">The Life of Beopjeong</h1>
+          <p class="life-dates"><span lang="ko">법정 스님 · 法頂</span> · 1932–2010</p>
+          <div class="life-title-links">
+            <a class="inline-arrow-link" href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943">Pure and Fragrant — Official Free PDF →</a>
+            <a class="inline-arrow-link" href="#essay" data-view-jump="article-view">Read scholarly essay →</a>
+          </div>
+        </div>
+
+        <div class="life-overview-col">
+          <p class="overview">Korean Buddhist monk, essayist, and democracy activist. From a small village at land's end to the center of Korea's democratic resistance, Beopjeong's life wove together spiritual practice, literary production, and political courage across nearly eight decades.</p>
+          <p class="source-help">Every entry below links inline to its primary or scholarly source—<cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943">Pure and Fragrant</a></cite> (2021), open-access Korean scholarship by Yeo Taedong (<cite>Journal of Buddhism and Society</cite>), Korea Democracy Foundation archives, Korean press articles quoting Beopjeong's poems and essays, and May 18 Memorial Foundation footage. Expand any entry for notes and excerpts.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="life-controls" aria-label="Filter timeline and jump by era">
+      <div class="thread-filter-row">
+        <div class="thread-filters" role="group" aria-label="Filter events by thread">
+          <button type="button" class="thread-btn" data-thread="all" aria-pressed="true">All events</button>
+          <button type="button" class="thread-btn" data-thread="spiritual" aria-pressed="false"><span class="thread-dot spiritual"></span>Spiritual / Monastic</button>
+          <button type="button" class="thread-btn" data-thread="political" aria-pressed="false"><span class="thread-dot political"></span>Political / Resistance</button>
+          <button type="button" class="thread-btn" data-thread="literary" aria-pressed="false"><span class="thread-dot literary"></span>Literary / Publication</button>
+        </div>
+        <span class="timeline-count" id="timeline-count" aria-live="polite"></span>
+      </div>
+      <nav class="phase-jump" aria-label="Jump to biographical era">
+        <a href="#phase-formation">Formation<span class="pj-yr">1932–55</span></a>
+        <a href="#phase-early-monastic">Early Monastic<span class="pj-yr">1956–64</span></a>
+        <a href="#phase-political-awakening">Political Awakening<span class="pj-yr">1960–66</span></a>
+        <a href="#phase-direct-activism">Direct Activism<span class="pj-yr">1971–75</span></a>
+        <a href="#phase-strategic-retreat">Strategic Retreat<span class="pj-yr">1975–93</span></a>
+        <a href="#phase-institutional">Institutional<span class="pj-yr">1994–2025</span></a>
+      </nav>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="timeline-container" id="timeline">
+        <noscript><p>The interactive timeline requires JavaScript. The <a href="#section-2">scholarly essay’s biographical section</a> remains available.</p></noscript>
+      </div>
+
+      <aside class="map-wrapper" id="life-map" aria-labelledby="map-heading">
+        <h2 class="map-heading" id="map-heading">Places in Beopjeong’s life</h2>
+        <label class="map-select-label" for="place-select">Explore a place</label>
+        <select id="place-select"><option value="">Korea overview (12 places)</option></select>
+        <div class="map-container">
+          <div id="map" role="region" aria-label="Map of places in Beopjeong’s life"></div>
+        </div>
+        <p id="map-status" role="status"></p>
+        <p class="map-help">Markers show approximate locations. Dashed lines connect selected places in biographical sequence; they are not travel routes.</p>
+        <a class="map-skip" href="#timeline">Jump to chronology</a>
+      </aside>
+    </div>
+
+    <section class="essay-drawer-band" aria-labelledby="essay-drawer-heading">
+      <div>
+        <h2 id="essay-drawer-heading">Scholarly Essay</h2>
+        <p class="essay-drawer-meta">Matty Wegehaupt · Lawrence University</p>
+      </div>
+      <div>
+        <p class="essay-drawer-title">“Entry into the Realm of the Beopjeong”: The <cite>Hwaeom-gyeong</cite> as Narrative Architecture in the Prose Essays of Korean Buddhist Master Beopjeong</p>
+        <p class="essay-drawer-summary">An argument through close readings of <cite>Pure and Fragrant</cite> (2021) and <cite>May All Beings Be Happy</cite> (2006) that Beopjeong transplanted the <cite>Gandavyuha</cite> pilgrimage structure into the modern Korean essay, complete with 61 notes and artwork plates.</p>
+        <a class="btn btn-outline" href="#essay" data-view-jump="article-view">Read the scholarly essay →</a>
+      </div>
+    </section>
+  </div><!-- /dashboard-view -->
+
+  <!-- TUCKED SCHOLARLY ESSAY VIEW -->
+  <div id="article-view" class="wrap view-hidden">
+    <article id="article" lang="en">
+  <div class="essay-back-row">
+    <a class="inline-arrow-link" href="#life" data-view-jump="dashboard-view">← Back to Life &amp; Map</a>
+  </div>
+
 
   <!-- ============================================================
        HERO: Title, Author, Affiliation
        ============================================================ -->
-  <header class="hero">
+  <header class="essay-header">
     <figure class="hero-portrait">
-      <img src="images/beopjeong-portrait-2.jpg" alt="Beopjeong Seunim (法頂, 1932-2010)" width="1014" height="1300" fetchpriority="high">
+      <img src="images/beopjeong-portrait-2.jpg" alt="Beopjeong Seunim (法頂, 1932-2010)" width="1014" height="1300" loading="lazy" decoding="async">
       <figcaption><span lang="ko" class="korean">Beopjeong</span> Seunim (<span lang="ko" class="hanja">法頂</span>, 1932&ndash;2010). Photo: Jeon Jae-woo (<span lang="ko">전재우</span>), Korean Buddhist Photography Research Institute. <a href="http://beopjeong.clean94.or.kr/gallery/242">Foundation archive</a>.</figcaption>
     </figure>
 
     <h1>"Entry into the Realm of the <span lang="ko" class="korean">Beopjeong</span>": The <cite><span lang="ko" class="korean title-italic">Hwaeom-gyeong</span></cite> as Narrative Architecture in the Prose Essays of Korean Buddhist Master <span lang="ko" class="korean">Beopjeong</span></h1>
-
-    <div class="hero-rule" aria-hidden="true"></div>
 
     <div class="author-info">
       <p class="author-name">Matty Wegehaupt</p>
       <p class="author-affiliation">Lawrence University</p>
     </div>
   </header>
-
-  <div class="scroll-indicator" aria-hidden="true">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <polyline points="6 9 12 15 18 9"></polyline>
-    </svg>
-  </div>
 
   <!-- ============================================================
        ABSTRACT
@@ -105,8 +184,6 @@
       <li>narrative architecture</li>
     </ul>
   </div>
-
-  <div class="section-divider-visible" aria-hidden="true"></div>
 
   <!-- ============================================================
        SECTION I: Introduction
@@ -683,42 +760,15 @@
   </section>
 
 </article>
+  </div><!-- /article-view -->
+</main>
 
 <footer class="page-footer">
-  <p>&copy; 2026 Matty Wegehaupt. All rights reserved.</p>
-  <p>Image credits and source links appear in the captions. The article copyright does not replace the individual image licenses.</p>
+  <div class="wrap">
+    <p>&copy; 2026 Matty Wegehaupt. Maintained alongside <a href="https://beopjeonghak.vercel.app/">Beopjeonghak</a>.</p>
+    <p>Image credits and source links appear in the captions. The essay copyright does not replace individual image licenses.</p>
+  </div>
 </footer>
-</div><!-- /article-view -->
-
-<div id="dashboard-view" class="view-hidden">
-  <div class="dashboard-header" id="dashboard" tabindex="-1">
-    <h1>The Life of Beopjeong (<span class="hanja" lang="ko">&#27861;&#38914;</span>, 1932&ndash;2010)</h1>
-    <p class="subtitle">A Teaching Resource</p>
-    <p class="overview">Korean Buddhist monk, essayist, and democracy activist. From a small village at land's end to the center of Korea's democratic resistance, Beopjeong's life wove together spiritual practice, literary production, and political courage across nearly eight decades.</p>
-    <p class="source-help">A working chronology, drawing on <cite><a href="https://www.buddhism.or.kr/board/file_down.php?baidx=290943">Pure and Fragrant</a></cite> (2021) and additional records. Expand an event for its source and any unresolved date or quotation. Publication entries do not imply that a book was published at a mapped residence.</p>
-    <div class="dashboard-legend">
-      <div class="legend-item"><span class="legend-dot political"></span> Political / Resistance</div>
-      <div class="legend-item"><span class="legend-dot spiritual"></span> Spiritual / Monastic</div>
-      <div class="legend-item"><span class="legend-dot literary"></span> Literary / Publication</div>
-    </div>
-  </div>
-  <div class="dashboard-grid">
-
-    <div class="map-wrapper" id="life-map">
-      <h2 class="map-heading">Places in Beopjeong’s life</h2>
-      <label for="place-select">Explore a place</label>
-      <select id="place-select"><option value="">Korea overview</option></select>
-      <p id="map-status" role="status"></p>
-      <div class="map-container">
-        <div id="map" role="region" aria-label="Map of places in Beopjeong’s life"></div>
-      </div>
-      <p class="map-help">Markers show approximate locations. Dashed lines connect selected places in biographical sequence; they are not travel routes.</p>
-      <a href="#timeline">Skip map and read timeline</a>
-    </div>
-    <div class="timeline-container" id="timeline"><noscript><p>The interactive timeline requires JavaScript. The <a href="#section-2">article’s biographical section</a> remains available.</p></noscript></div>
-  </div>
-</div><!-- /dashboard-view -->
-</main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="scripts.js"></script>
