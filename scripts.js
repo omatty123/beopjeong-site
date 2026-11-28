@@ -167,7 +167,7 @@
 
     // STRATEGIC RETREAT (1975-1993)
     { id: 41, date: "1976", phase: "strategic-retreat", thread: "literary", title: "Publishes Musoyu (Non-Possession)", locationId: "songgwang-sa", summary: "Publishes his breakthrough essay collection.", detail: "" },
-    { id: 42, date: "1976", phase: "strategic-retreat", thread: "political", title: "Sends Musoyu royalty to Jang Junha's family", locationId: "songgwang-sa", summary: "Sends entire royalty for Jang's daughter's wedding.", detail: "" },
+    { id: 42, date: "1976", phase: "strategic-retreat", thread: "political", title: "Gives Jang Junha's widow money for their daughter's wedding", locationId: "songgwang-sa", summary: "Leaves an envelope of money with Kim Hee-suk, Jang Junha's widow, so the family can hold their eldest daughter's wedding.", detail: "Kim Hee-suk recalled that he knocked early one morning, said only \"Marry off your daughter,\" left the envelope, and hurried away. Yun Cheong-gwang wrote that it was his first royalty from Musoyu, 500,000 won, handed over unopened." },
     { id: 43, date: "1976.8", phase: "strategic-retreat", thread: "political", title: '"A Letter Floating to Teacher Jang Junha"', locationId: "songgwang-sa", summary: "Publishes in Ssi'al-ui Sori, defying the censorship ban.", detail: '"How can you sleep peacefully with so much of this life\'s work left undone?"' },
     { id: 44, date: "1978", phase: "strategic-retreat", thread: "literary", title: "Publishes Seo inneun saramdeul (Standing People)", locationId: "songgwang-sa", summary: 'Dedicated to those "forced to stand while others got to sit."', detail: "" },
     { id: 45, date: "1980.5.17", phase: "strategic-retreat", thread: "political", title: "Buddhist lecture at Gwangju Civic Center", locationId: "gwangju", summary: "Kim Dongsu serves as emcee.", detail: "" },
@@ -177,14 +177,15 @@
     { id: 49, date: "1986", phase: "strategic-retreat", thread: "literary", title: "Publishes Mulsori Baramsori", locationId: "songgwang-sa", summary: '"Historical truth cannot be concealed no matter how hard you try."', detail: "" },
     { id: 50, date: "1989", phase: "strategic-retreat", thread: "literary", title: "Publishes Teongbin Chungman (Totally Empty Abundance)", locationId: "songgwang-sa", summary: "Sixth of the ten collections selected for Pure and Fragrant.", detail: "" },
     { id: 51, date: "1989.4", phase: "strategic-retreat", thread: "political", title: "Ham Seokheon dies; Beopjeong writes tribute", locationId: "seoul-jongno", summary: "Beopjeong writes a tribute.", detail: "" },
+    { id: 62, date: "1992", phase: "strategic-retreat", thread: "spiritual", title: "Leaves Bulil-am for a mountain cabin in Gangwon-do", locationId: "gangwon-cabin", summary: "Leaves Bulil-am after seventeen years and moves alone to a cabin in Jjeudegi-gol, in the Odaesan foothills of Pyeongchang County, Gangwon-do.", detail: "He lived and practiced there from 1992. The cabin sits on a sunny slope about ten minutes up a footpath from the Jinbu–Yeongok road, across a stream." },
     { id: 52, date: "1993", phase: "strategic-retreat", thread: "literary", title: "Publishes Beorigo Tteonagi (Abandoning and Departing)", locationId: "", summary: "The Burning House parable explains the arc from activism to retreat.", detail: "Pure and Fragrant groups this volume with the writings from Suryu sanbang in Gangwon-do. No precise cabin marker is assigned." },
 
     // INSTITUTIONAL (1994-2010)
     { id: 53, date: "1994", phase: "institutional", thread: "spiritual", title: 'Founds "Malggo Hyanggiropge" (Pure and Fragrant) movement', locationId: "", summary: "Launches the Pure and Fragrant civic movement.", detail: "The foundation chronology distinguishes founding on January 1 from public inaugural lectures in March. Sources differ on the March day; the former March 26 event date has therefore been broadened." },
     { id: 54, date: "1996", phase: "institutional", thread: "literary", title: "Publishes The Forest the Birds Have All Left Is So Lonely", locationId: "", summary: "Eighth of the ten collections selected for Pure and Fragrant.", detail: "Associated with the Gangwon-do cabin period, rather than Songgwang-sa." },
     { id: 55, date: "1997", phase: "institutional", thread: "spiritual", title: "Founds Gilsang-sa Temple in Seoul", locationId: "gilsangsa", summary: "Converted from former Daewongak gisaeng house. Cardinal Kim Sou-hwan gives inauguration speech.", detail: "" },
-    { id: 56, date: "1999", phase: "institutional", thread: "literary", title: "Publishes Odumak Pyeonji (Letters from the Cabin)", locationId: "", summary: "Ninth of the ten collections selected for Pure and Fragrant.", detail: "Associated with the Gangwon-do cabin period, rather than Songgwang-sa." },
-    { id: 57, date: "2004", phase: "institutional", thread: "literary", title: "Publishes Hollo saneun jeulgeoum", locationId: "", summary: "The Pleasure of Living Alone.", detail: "Associated with the Gangwon-do cabin period, rather than Songgwang-sa." },
+    { id: 56, date: "1999", phase: "institutional", thread: "literary", title: "Publishes Odumak Pyeonji (Letters from the Cabin)", locationId: "gangwon-cabin", summary: "Ninth of the ten collections selected for Pure and Fragrant.", detail: "Associated with the Gangwon-do cabin period, rather than Songgwang-sa." },
+    { id: 57, date: "2004", phase: "institutional", thread: "literary", title: "Publishes Hollo saneun jeulgeoum", locationId: "gangwon-cabin", summary: "The Pleasure of Living Alone.", detail: "Associated with the Gangwon-do cabin period, rather than Songgwang-sa." },
     { id: 58, date: "2006", phase: "institutional", thread: "literary", title: "May All Beings Be Happy published in English", locationId: "", summary: "Translated by Matty Wegehaupt.", detail: "" },
     { id: 59, date: "2010.3.11", phase: "institutional", thread: "spiritual", title: "Dies of lung cancer at Gilsang-sa", locationId: "gilsangsa", summary: "Simple cremation per his \"Preliminary Will.\" Eleven books on bestseller lists.", detail: "" },
     { id: 60, date: "2021", phase: "institutional", thread: "literary", title: "Pure and Fragrant published in English", locationId: "", summary: "Translated by Matty Wegehaupt.", detail: "" },
@@ -686,10 +687,14 @@
     "sources": [
       {
         "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=302637",
-        "label": "Hyundae Bulgyo (Jang Junha family recollection)"
+        "label": "Hyundae Bulgyo, Feb 21, 2020 (Kim Hee-suk, 2004 interview)"
+      },
+      {
+        "url": "https://www.asiae.co.kr/article/2011050911153246098",
+        "label": "Asia Economy, May 9, 2011 (Yun Cheong-gwang)"
       }
     ],
-    "note": "Jang Junha's widow Kim Hee-suk recalled Beopjeong quietly delivering an envelope of money ahead of their eldest daughter's wedding."
+    "note": "Kim Hee-suk's account, from a 2004 interview, is retold in Byeon Taekju's Hyundae Bulgyo column; she thought the money was his manuscript fees. Yun Cheong-gwang identifies it as the first Musoyu royalty (500,000 won). Neither source gives the year; 1976 follows from Musoyu's publication."
   },
   "43": {
     "sources": [
@@ -876,6 +881,19 @@
     ],
     "note": "Confirms his death on March 11, 2010 at Gilsang-sa and simple cremation per his will."
   },
+  "62": {
+    "sources": [
+      {
+        "url": "https://m.seoul.co.kr/news/2010/03/13/20100313800027",
+        "label": "Seoul Shinmun (Mar 13, 2010)"
+      },
+      {
+        "url": "https://www.segye.com/newsView/20100313000969",
+        "label": "Segye Ilbo (Mar 13, 2010)"
+      }
+    ],
+    "note": "Both reports, filed on the day of his cremation, describe the Jjeudegi-gol cabin in the Odaesan foothills of Pyeongchang where he lived and practiced from 1992."
+  },
   "60": {
     "sources": [
       {
@@ -911,7 +929,8 @@
     { id: "tongdo-sa", name: "Tongdo-sa, Yangsan", coords: [35.47, 129.06], description: "Buddhist Dictionary compilation. Where Beopjeong experienced the April 19 Revolution.", dates: "1960-1961", thread: "spiritual" },
     { id: "seoul-jongno", name: "Seoul - Jongno", coords: [37.57, 126.99], description: "Political center. Sasangge offices where Beopjeong first met Jang Junha (1963). Site of democratic movement organizing.", dates: "1963-1975", thread: "political" },
     { id: "seoul-bongeunsa", name: "Seoul - Daraehon/Bongeunsa", coords: [37.51, 127.06], description: "Activism base (1963-1975). Six-plus years at Taraehon residence, 'mingling with democracy activists.'", dates: "1963-1975", thread: "political" },
-    { id: "songgwang-sa", name: "Songgwang-sa / Puril-am, Suncheon", coords: [35.0019, 127.2756], description: "Hermitage rebuilt 1975. Site of 'strategic retreat' after Inhyeokdang and Jang Junha's death. Core essay-writing period.", dates: "1975-2010", thread: "spiritual" },
+    { id: "songgwang-sa", name: "Songgwang-sa / Puril-am, Suncheon", coords: [35.0019, 127.2756], description: "Hermitage rebuilt 1975. Site of 'strategic retreat' after Inhyeokdang and Jang Junha's death. Core essay-writing period. He left for Gangwon-do in 1992.", dates: "1975-1992", thread: "spiritual" },
+    { id: "gangwon-cabin", name: "Gangwon-do cabin, Odaesan (approximate)", coords: [37.73, 128.62], description: "Mountain cabin in Jjeudegi-gol, Odaesan foothills, Pyeongchang County, where he lived and practiced from 1992. Privately owned; the pin is approximate.", dates: "1992-2010", thread: "spiritual" },
     { id: "gwangju", name: "Gwangju", coords: [35.16, 126.85], description: "May 17, 1980: Buddhist lecture at Civic Center. Kim Dongsu, who organized the event, killed during the uprising.", dates: "1980", thread: "political" },
     { id: "gilsangsa", name: "Seoul - Gilsang-sa, Seongbuk-dong", coords: [37.60, 127.00], description: "Temple founded 1997. Converted from former Daewongak gisaeng house. Beopjeong's final home. Died here March 11, 2010.", dates: "1997-2010", thread: "spiritual" },
     { id: "gyeongju", name: "Gyeongju", coords: [35.86, 129.22], description: "Pilgrimage site (1957). Visited Bulguk-sa, Seokguram, and other ancient Buddhist sites.", dates: "1957", thread: "spiritual" }
@@ -1078,7 +1097,7 @@
     var countEl = document.getElementById('timeline-count');
     if (countEl) {
       countEl.textContent = activeThread === 'all'
-        ? shownCount + ' events · 12 mapped places'
+        ? shownCount + ' events · ' + mapLocations.length + ' mapped places'
         : shownCount + ' of ' + timelineEvents.length + ' events';
     }
 
@@ -1143,7 +1162,7 @@
 
     map = L.map('map', {
       scrollWheelZoom: false
-    }).setView([35.5, 127.5], 7);
+    }).fitBounds(mapLocations.map(function (l) { return l.coords; }), { padding: [24, 24] });
 
     // Keyless Esri World Light Gray Canvas + Reference labels (avoids CARTO API key watermark)
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
@@ -1240,13 +1259,14 @@
     });
 
     var select = document.getElementById('place-select');
+    if (select.options[0]) select.options[0].textContent = 'Korea overview (' + mapLocations.length + ' places)';
     mapLocations.forEach(function (loc) {
       var option = document.createElement('option'); option.value = loc.id; option.textContent = loc.name;
       select.appendChild(option);
     });
     select.addEventListener('change', function () {
       if (!select.value) {
-        if (map) { map.closePopup(); map.setView([35.5, 127.5], 7, { animate: !reducedMotion.matches }); }
+        if (map) { map.closePopup(); map.fitBounds(mapLocations.map(function (l) { return l.coords; }), { padding: [24, 24], animate: !reducedMotion.matches }); }
         document.getElementById('map-status').textContent = '';
         return;
       }
